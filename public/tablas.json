@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 5.73,
+    "altura": 5.82,
     "anterior": 5.65,
-    "fecha": "2026-11-28T03:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 5.33,
+    "altura": 5.32,
     "anterior": 5.37,
-    "fecha": "2026-11-28T09:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -160,7 +160,7 @@
     "rio": "Paraná",
     "altura": 5.12,
     "anterior": 5.18,
-    "fecha": "2026-11-28T09:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.71,
     "anterior": 5.74,
-    "fecha": "2026-11-28T12:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.38,
     "anterior": 5.36,
-    "fecha": "2026-11-28T09:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -293,7 +293,7 @@
    {
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
-    "altura": 2.59,
+    "altura": 2.6,
     "anterior": 2.67,
     "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 3.4,
@@ -502,18 +502,18 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 3.44,
+    "altura": 3.42,
     "anterior": 3.35,
-    "fecha": "2026-11-28T03:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 2.64,
+    "altura": 2.62,
     "anterior": 2.53,
-    "fecha": "2026-11-28T03:00:00.000Z",
+    "fecha": "2026-11-28T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
