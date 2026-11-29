@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 5.13,
-    "anterior": 5.11,
-    "fecha": "2026-11-28T03:00:00.000Z",
+    "altura": 5.25,
+    "anterior": 5.13,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
