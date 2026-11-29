@@ -24,8 +24,8 @@
     "puerto": "Libertad",
     "rio": "Paraná",
     "altura": 23.4,
-    "anterior": 22.7,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "anterior": 23.4,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -60,17 +60,17 @@
     "puerto": "Santa Ana",
     "rio": "Paraná",
     "altura": 8.97,
-    "anterior": 8.66,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "anterior": 8.74,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
    {
     "puerto": "Posadas",
     "rio": "Paraná",
-    "altura": 10.29,
-    "anterior": 10.33,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 10.32,
+    "anterior": 10.29,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 5.31,
-    "anterior": 5.37,
-    "fecha": "2026-11-28T21:00:00.000Z",
+    "altura": 5.3,
+    "anterior": 5.33,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -185,36 +185,36 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 5.96,
-    "anterior": 5.99,
-    "fecha": "2026-11-28T21:00:00.000Z",
+    "altura": 5.95,
+    "anterior": 5.97,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
    {
     "puerto": "Santa Elena",
     "rio": "Paraná",
-    "altura": 6.01,
-    "anterior": 6.05,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 6,
+    "anterior": 6.01,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 6.9,
     "evac": 7.25
    },
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 5.96,
-    "anterior": 6.04,
-    "fecha": "2026-11-28T21:00:00.000Z",
+    "altura": 5.94,
+    "anterior": 6.01,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.43,
-    "anterior": 5.49,
-    "fecha": "2026-11-29T00:00:00.000Z",
+    "altura": 5.42,
+    "anterior": 5.45,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -231,8 +231,8 @@
     "puerto": "Diamante",
     "rio": "Paraná",
     "altura": 5.71,
-    "anterior": 5.74,
-    "fecha": "2026-11-29T00:00:00.000Z",
+    "anterior": 5.71,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -302,9 +302,9 @@
    {
     "puerto": "Baradero",
     "rio": "Delta Paraná",
-    "altura": 2.33,
-    "anterior": 2.3,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 2.35,
+    "anterior": 2.33,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
@@ -439,9 +439,9 @@
    {
     "puerto": "Mocoretá",
     "rio": "Uruguay",
-    "altura": 8.22,
-    "anterior": 8.32,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 8.24,
+    "anterior": 8.24,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
    },
