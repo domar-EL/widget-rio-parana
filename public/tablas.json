@@ -222,8 +222,8 @@
     "puerto": "Santa Fe",
     "rio": "Paraná",
     "altura": 5.62,
-    "anterior": 5.7,
-    "fecha": "2026-11-28T21:00:00.000Z",
+    "anterior": 5.64,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 4.69,
-    "anterior": 4.62,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 4.75,
+    "anterior": 4.66,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 5.65,
-    "anterior": 5.48,
-    "fecha": "2026-11-28T15:00:00.000Z",
+    "altura": 5.78,
+    "anterior": 5.55,
+    "fecha": "2026-11-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
