@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 5.25,
+    "altura": 5.27,
     "anterior": 5.13,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -466,18 +466,18 @@
    {
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
-    "altura": 34.08,
+    "altura": 34.16,
     "anterior": 34.12,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
    {
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
-    "altura": 10.9,
+    "altura": 10.69,
     "anterior": 10.78,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
@@ -502,18 +502,18 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 3.42,
+    "altura": 3.5,
     "anterior": 3.44,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 2.6,
+    "altura": 2.68,
     "anterior": 2.64,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
