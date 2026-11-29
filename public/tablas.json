@@ -68,9 +68,9 @@
    {
     "puerto": "Posadas",
     "rio": "Paraná",
-    "altura": 10.32,
+    "altura": 10.35,
     "anterior": 10.29,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -95,9 +95,9 @@
    {
     "puerto": "Itati",
     "rio": "Paraná",
-    "altura": 6.37,
+    "altura": 6.49,
     "anterior": 6.24,
-    "fecha": "2026-11-29T03:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.4,
     "anterior": 5.38,
-    "fecha": "2026-11-29T09:00:00.000Z",
+    "fecha": "2026-11-29T15:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
