@@ -52,7 +52,7 @@
     "rio": "Paraná",
     "altura": 6.79,
     "anterior": 6.79,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 9.5,
     "evac": 10
    },
@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 5.96,
+    "altura": 5.98,
     "anterior": 5.78,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 5.65,
+    "altura": 5.73,
     "anterior": 5.67,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.58,
+    "altura": 5.56,
     "anterior": 5.62,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.35,
     "anterior": 5.39,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 1.9,
+    "altura": 2,
     "anterior": 1.96,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
