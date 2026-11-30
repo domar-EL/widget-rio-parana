@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.06,
+    "altura": 7.05,
     "anterior": 7.17,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -214,7 +214,7 @@
     "rio": "Paraná",
     "altura": 5.36,
     "anterior": 5.41,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,16 +232,16 @@
     "rio": "Paraná",
     "altura": 5.67,
     "anterior": 5.7,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.41,
+    "altura": 5.42,
     "anterior": 5.4,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T18:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -302,9 +302,9 @@
    {
     "puerto": "Baradero",
     "rio": "Delta Paraná",
-    "altura": 2.35,
+    "altura": 2.3,
     "anterior": 2.35,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
