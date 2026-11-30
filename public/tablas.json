@@ -5,18 +5,18 @@
    {
     "puerto": "Andresito",
     "rio": "Iguazú",
-    "altura": 3.1,
+    "altura": 2.4,
     "anterior": 2.6,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 10.5,
     "evac": 13.5
    },
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 24.2,
+    "altura": 24,
     "anterior": 24.3,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 6.07,
+    "altura": 6.15,
     "anterior": 5.9,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 5.38,
+    "altura": 5.43,
     "anterior": 5.25,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 5.92,
+    "altura": 5.91,
     "anterior": 5.95,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -196,16 +196,16 @@
     "rio": "Paraná",
     "altura": 5.94,
     "anterior": 6,
-    "fecha": "2026-11-30T03:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 6.9,
     "evac": 7.25
    },
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 5.85,
+    "altura": 5.78,
     "anterior": 5.94,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -431,7 +431,7 @@
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
     "altura": 5.43,
-    "anterior": 4.58,
+    "anterior": 5.06,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
@@ -458,7 +458,7 @@
     "puerto": "Federación Embalse",
     "rio": "Uruguay",
     "altura": 34.44,
-    "anterior": 34.19,
+    "anterior": 34.17,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": null,
     "evac": null
@@ -467,7 +467,7 @@
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
     "altura": 34.34,
-    "anterior": 34.12,
+    "anterior": 34.08,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
@@ -476,7 +476,7 @@
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
     "altura": 11.04,
-    "anterior": 10.78,
+    "anterior": 10.9,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
@@ -485,7 +485,7 @@
     "puerto": "Concordia",
     "rio": "Uruguay",
     "altura": 7.81,
-    "anterior": 7.66,
+    "anterior": 7.74,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
@@ -494,7 +494,7 @@
     "puerto": "Colón",
     "rio": "Uruguay",
     "altura": 4.46,
-    "anterior": 4.37,
+    "anterior": 4.46,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
@@ -503,7 +503,7 @@
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
     "altura": 3.5,
-    "anterior": 3.44,
+    "anterior": 3.42,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
@@ -512,7 +512,7 @@
     "puerto": "Campichuelo",
     "rio": "Uruguay",
     "altura": 2.7,
-    "anterior": 2.64,
+    "anterior": 2.6,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
@@ -521,7 +521,7 @@
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
     "altura": 2,
-    "anterior": 1.96,
+    "anterior": 1.86,
     "fecha": "2026-11-30T15:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
