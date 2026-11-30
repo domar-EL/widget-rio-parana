@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.1,
+    "altura": 7.08,
     "anterior": 7.17,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.68,
+    "altura": 5.67,
     "anterior": 5.7,
-    "fecha": "2026-11-30T09:00:00.000Z",
+    "fecha": "2026-11-30T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
