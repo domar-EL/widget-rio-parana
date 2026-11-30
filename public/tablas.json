@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 3.25,
-    "anterior": 3.4,
-    "fecha": "2026-11-29T15:00:00.000Z",
+    "altura": 3.21,
+    "anterior": 3.3,
+    "fecha": "2026-11-30T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 5.27,
-    "anterior": 5.13,
-    "fecha": "2026-11-29T15:00:00.000Z",
+    "altura": 5.38,
+    "anterior": 5.25,
+    "fecha": "2026-11-30T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
