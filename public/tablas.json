@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.29,
+    "altura": 3.26,
     "anterior": 3.25,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
