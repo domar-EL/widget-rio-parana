@@ -3,6 +3,321 @@
   "fecha": "2026-12-01",
   "filas": [
    {
+    "puerto": "Andresito",
+    "rio": "Iguazú",
+    "altura": 2.7,
+    "anterior": 3.1,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 10.5,
+    "evac": 13.5
+   },
+   {
+    "puerto": "Iguazú",
+    "rio": "Iguazú",
+    "altura": 23.4,
+    "anterior": 24.2,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 25,
+    "evac": 28
+   },
+   {
+    "puerto": "Libertad",
+    "rio": "Paraná",
+    "altura": 22.6,
+    "anterior": 23.3,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 29,
+    "evac": 31
+   },
+   {
+    "puerto": "Eldorado",
+    "rio": "Paraná",
+    "altura": 17.3,
+    "anterior": 17.75,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 23,
+    "evac": 25
+   },
+   {
+    "puerto": "Libertador",
+    "rio": "Paraná",
+    "altura": 13.55,
+    "anterior": 13.87,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 14.5,
+    "evac": 15.5
+   },
+   {
+    "puerto": "Puerto Mani",
+    "rio": "Paraná",
+    "altura": 6.79,
+    "anterior": 6.79,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 9.5,
+    "evac": 10
+   },
+   {
+    "puerto": "Santa Ana",
+    "rio": "Paraná",
+    "altura": 8.97,
+    "anterior": 8.97,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 9.3,
+    "evac": 9.8
+   },
+   {
+    "puerto": "Posadas",
+    "rio": "Paraná",
+    "altura": 10.37,
+    "anterior": 10.37,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 11,
+    "evac": 12
+   },
+   {
+    "puerto": "Ituzaingó",
+    "rio": "Paraná",
+    "altura": 3.2,
+    "anterior": 3.21,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 3.5,
+    "evac": 4
+   },
+   {
+    "puerto": "Ita Ibate",
+    "rio": "Paraná",
+    "altura": 5.4,
+    "anterior": 5.5,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 7,
+    "evac": 7.5
+   },
+   {
+    "puerto": "Itati",
+    "rio": "Paraná",
+    "altura": 6.58,
+    "anterior": 6.6,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.8,
+    "evac": 7.5
+   },
+   {
+    "puerto": "Paso de la Patria",
+    "rio": "Paraná",
+    "altura": 6.37,
+    "anterior": 6.27,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.5,
+    "evac": 7
+   },
+   {
+    "puerto": "Corrientes",
+    "rio": "Paraná",
+    "altura": 6.2,
+    "anterior": 6.07,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.5,
+    "evac": 7
+   },
+   {
+    "puerto": "Barranqueras",
+    "rio": "Paraná",
+    "altura": 6.07,
+    "anterior": 5.96,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6,
+    "evac": 6.5
+   },
+   {
+    "puerto": "Empedrado",
+    "rio": "Paraná",
+    "altura": 5.46,
+    "anterior": 5.38,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.5,
+    "evac": 6.7
+   },
+   {
+    "puerto": "Bella Vista",
+    "rio": "Paraná",
+    "altura": 5.75,
+    "anterior": 5.65,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6,
+    "evac": 6.4
+   },
+   {
+    "puerto": "Goya",
+    "rio": "Paraná",
+    "altura": 5.36,
+    "anterior": 5.33,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.2,
+    "evac": 5.7
+   },
+   {
+    "puerto": "Reconquista",
+    "rio": "Paraná",
+    "altura": 5.07,
+    "anterior": 5.1,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.1,
+    "evac": 5.3
+   },
+   {
+    "puerto": "Esquina",
+    "rio": "Paraná",
+    "altura": 5.08,
+    "anterior": 5.1,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5,
+    "evac": 5.4
+   },
+   {
+    "puerto": "San Javier (Santa Fe)",
+    "rio": "San Javier",
+    "altura": 7.02,
+    "anterior": 7.1,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6,
+    "evac": 6.5
+   },
+   {
+    "puerto": "La Paz",
+    "rio": "Paraná",
+    "altura": 5.91,
+    "anterior": 5.92,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.8,
+    "evac": 6.15
+   },
+   {
+    "puerto": "Santa Elena",
+    "rio": "Paraná",
+    "altura": 5.85,
+    "anterior": 5.94,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.9,
+    "evac": 7.25
+   },
+   {
+    "puerto": "Hernandarias",
+    "rio": "Paraná",
+    "altura": 5.76,
+    "anterior": 5.85,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.5,
+    "evac": 6
+   },
+   {
+    "puerto": "Paraná",
+    "rio": "Paraná",
+    "altura": 5.33,
+    "anterior": 5.37,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 4.7,
+    "evac": 5
+   },
+   {
+    "puerto": "Santa Fe",
+    "rio": "Paraná",
+    "altura": 5.55,
+    "anterior": 5.58,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.3,
+    "evac": 5.7
+   },
+   {
+    "puerto": "Diamante",
+    "rio": "Paraná",
+    "altura": 5.66,
+    "anterior": 5.68,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.3,
+    "evac": 5.5
+   },
+   {
+    "puerto": "Victoria",
+    "rio": "Paraná",
+    "altura": 5.42,
+    "anterior": 5.41,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 4.6,
+    "evac": 4.9
+   },
+   {
+    "puerto": "San Lorenzo",
+    "rio": "Paraná",
+    "altura": 5.32,
+    "anterior": 5.37,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.2,
+    "evac": 5.7
+   },
+   {
+    "puerto": "Rosario",
+    "rio": "Paraná",
+    "altura": 4.95,
+    "anterior": 4.95,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5,
+    "evac": 5.3
+   },
+   {
+    "puerto": "Villa Constitución",
+    "rio": "Paraná",
+    "altura": 4.07,
+    "anterior": 4.07,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 4,
+    "evac": 4.5
+   },
+   {
+    "puerto": "San Nicolás",
+    "rio": "Paraná",
+    "altura": 3.75,
+    "anterior": 3.73,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 4.2,
+    "evac": 5
+   },
+   {
+    "puerto": "Ramallo",
+    "rio": "Paraná",
+    "altura": 3.29,
+    "anterior": 3.26,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 3.5,
+    "evac": 4
+   },
+   {
+    "puerto": "San Pedro",
+    "rio": "Delta Paraná",
+    "altura": 2.64,
+    "anterior": 2.62,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 3.4,
+    "evac": 3.6
+   },
+   {
+    "puerto": "Baradero",
+    "rio": "Delta Paraná",
+    "altura": 2.3,
+    "anterior": 2.35,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 2.7,
+    "evac": 3.1
+   },
+   {
+    "puerto": "Pilcomayo",
+    "rio": "Paraguay",
+    "altura": 4.47,
+    "anterior": 4.27,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 5.35,
+    "evac": 6
+   },
+   {
     "puerto": "Bouvier",
     "rio": "Paraguay",
     "altura": null,
@@ -10,6 +325,42 @@
     "fecha": "2026-12-01T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
+   },
+   {
+    "puerto": "Formosa",
+    "rio": "Paraguay",
+    "altura": 5.05,
+    "anterior": 4.93,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 7.8,
+    "evac": 8.3
+   },
+   {
+    "puerto": "Bermejo",
+    "rio": "Paraguay",
+    "altura": 5,
+    "anterior": 4.83,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.5,
+    "evac": 7
+   },
+   {
+    "puerto": "Las Palmas",
+    "rio": "Paraguay",
+    "altura": 6.09,
+    "anterior": 5.96,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.5,
+    "evac": 7
+   },
+   {
+    "puerto": "Isla del Cerrito",
+    "rio": "Paraguay",
+    "altura": null,
+    "anterior": 6.04,
+    "fecha": "2026-12-01T03:00:00.000Z",
+    "alerta": 6.2,
+    "evac": 6.8
    }
   ]
  },
@@ -153,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 3.5,
     "anterior": 3.42,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -162,7 +513,7 @@
     "rio": "Uruguay",
     "altura": 2.7,
     "anterior": 2.6,
-    "fecha": "2026-11-30T15:00:00.000Z",
+    "fecha": "2026-11-30T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
