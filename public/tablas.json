@@ -415,6 +415,13 @@
     "altura": 2.41,
     "anterior": 2.42,
     "alerta": 4.7
+   },
+   {
+    "estacion": "Santo Tomé",
+    "rio": "Río Salado",
+    "altura": 5.3,
+    "anterior": 5.3,
+    "alerta": 4.7
    }
   ]
  },
