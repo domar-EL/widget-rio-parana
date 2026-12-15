@@ -401,6 +401,27 @@
     "altura": 1.88,
     "anterior": 1.48,
     "alerta": 4.5
+   },
+   {
+    "estacion": "Cululú (R.P. 50-s)",
+    "rio": "Arroyo Cululú",
+    "altura": 1.2,
+    "anterior": 0.66,
+    "alerta": 4
+   },
+   {
+    "estacion": "Recreo (R.P. 70)",
+    "rio": "Río Salado",
+    "altura": 2.37,
+    "anterior": 2.31,
+    "alerta": 4.7
+   },
+   {
+    "estacion": "Santo Tomé",
+    "rio": "Río Salado",
+    "altura": 5.22,
+    "anterior": 5.23,
+    "alerta": 4.7
    }
   ]
  },
