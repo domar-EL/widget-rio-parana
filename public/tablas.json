@@ -365,62 +365,62 @@
   ]
  },
  "salado": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "filas": [
    {
     "estacion": "Tostado (R.N. 95)",
     "rio": "Río Salado",
-    "altura": 3.67,
-    "anterior": 3.7,
+    "altura": 3.63,
+    "anterior": 3.67,
     "alerta": 4
    },
    {
     "estacion": "Calchaquí (R.P. 38)",
     "rio": "Río Calchaquí",
-    "altura": 3.04,
-    "anterior": 3.01,
+    "altura": 3.18,
+    "anterior": 3.04,
     "alerta": 3.5
    },
    {
     "estacion": "Paso de las Piedras (R.P. 39)",
     "rio": "Río Salado",
-    "altura": 4.15,
-    "anterior": 4.07,
+    "altura": 4.73,
+    "anterior": 4.15,
     "alerta": 5
    },
    {
     "estacion": "San Justo (R.P. 2)",
     "rio": "Río Salado",
-    "altura": 6.33,
-    "anterior": 6.24,
+    "altura": 7.53,
+    "anterior": 6.33,
     "alerta": 9
    },
    {
     "estacion": "Emilia (R.P. 62)",
     "rio": "Río Salado",
-    "altura": 2.34,
-    "anterior": 2.35,
+    "altura": 3.08,
+    "anterior": 2.34,
     "alerta": 4.5
    },
    {
     "estacion": "Cululú (R.P. 50-s)",
     "rio": "Arroyo Cululú",
-    "altura": 1.07,
-    "anterior": 1.17,
+    "altura": 1.39,
+    "anterior": 1.07,
     "alerta": 4
    },
    {
     "estacion": "Recreo (R.P. 70)",
     "rio": "Río Salado",
-    "altura": 2.73,
-    "anterior": 2.8,
+    "altura": null,
+    "anterior": 2.73,
     "alerta": 4.7
    },
    {
     "estacion": "Santo Tomé",
     "rio": "Río Salado",
-    "altura": 5.33,
-    "anterior": 5.3,
+    "altura": 5.43,
+    "anterior": 5.33,
     "alerta": 4.7
    }
   ]
@@ -431,8 +431,8 @@
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
     "altura": 5.95,
-    "anterior": 5.91,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "anterior": 5.95,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
    },
@@ -440,8 +440,8 @@
     "puerto": "Mocoretá",
     "rio": "Uruguay",
     "altura": 7.24,
-    "anterior": 7.22,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "anterior": 7.24,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
    },
@@ -457,9 +457,9 @@
    {
     "puerto": "Federación Embalse",
     "rio": "Uruguay",
-    "altura": 32.5,
+    "altura": 32.49,
     "anterior": 32.5,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": null,
     "evac": null
    },
@@ -467,62 +467,62 @@
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
     "altura": 32.34,
-    "anterior": 32.39,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "anterior": 32.34,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
    {
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
-    "altura": 13.08,
-    "anterior": 12.93,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 13,
+    "anterior": 13.08,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 9.96,
-    "anterior": 9.82,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 9.97,
+    "anterior": 9.96,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
    {
     "puerto": "Colón",
     "rio": "Uruguay",
-    "altura": 5.89,
-    "anterior": 5.69,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 6.15,
+    "anterior": 5.89,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 4.52,
-    "anterior": 4.26,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 4.74,
+    "anterior": 4.52,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 3.68,
-    "anterior": 3.46,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 3.84,
+    "anterior": 3.68,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 2.12,
-    "anterior": 2.24,
-    "fecha": "2026-12-21T03:00:00.000Z",
+    "altura": 2.3,
+    "anterior": 2.12,
+    "fecha": "2026-12-22T03:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
