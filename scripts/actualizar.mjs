@@ -66,7 +66,8 @@ const URUGUAY = [   // [puerto, río, serie del INA]
 const SALADO_RIOS = [['Santo Tomé', 'Santo Tomé'], ['Recreo (R.P. 70)', 'Recreo (RP 70)']];   // [estación en el CIM, nombre en rios.json]
 const ALERTA_SALADO = 4.7;   // nivel de alerta en Santo Tomé y Recreo (CIM, INA y Rec. Hídricos)
 
-const MESES = { ENE: 1, FEB: 2, MAR: 3, ABR: 4, MAY: 5, JUN: 6, JUL: 7, AGO: 8, SEP: 9, SET: 9, OCT: 10, NOV: 11, DIC: 12 };
+const MESES = { ENE: 1, FEB: 2, MAR: 3, ABR: 4, MAY: 5, JUN: 6, JUL: 7, AGO: 8, SEP: 9, SET: 9, OCT: 10, NOV: 11, DIC: 12,
+  JAN: 1, APR: 4, AUG: 8, DEC: 12 };   // Prefectura escribe los meses en inglés
 const clave = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().trim();
 const num = s => { const n = parseFloat(String(s).replace(',', '.')); return Number.isFinite(n) ? n : null; };
 const texto = s => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -175,7 +176,7 @@ const dia = t => new Date(t).toLocaleDateString('es-AR', { timeZone: 'America/Ar
 const revisar = (que, t) => { if (viejo(t)) problemas.push(`${que}: la última lectura es del ${dia(t)}.`); };
 revisar('Santa Fe (INA), widgets y franja', observaciones.at(-1)?.t);
 // Prefectura publica varios registros por día: un día sin uno nuevo es que el equipo que la consulta no está subiendo.
-if (tPf && Date.now() - new Date(tPf) >= 864e5) problemas.push(`Santa Fe y tablas durante el día (Prefectura, ver donweb/): la última lectura es del ${dia(tPf)}.`);
+if (!tPf || Date.now() - new Date(tPf) >= 864e5) problemas.push(`Santa Fe y tablas durante el día (Prefectura, ver donweb/): ${tPf ? `la última lectura es del ${dia(tPf)}` : 'no hay una lectura de Santa Fe que se pueda leer en fuentes/prefectura.json'}.`);
 revisar('Tabla del Paraná (CIM FICH-UNL)', tablas.parana && `${tablas.parana.fecha}T00:00:00-03:00`);
 revisar('Tabla del Salado y widget de ríos (CIM FICH-UNL)', tablas.salado && `${tablas.salado.fecha}T00:00:00-03:00`);
 revisar('Tabla del Uruguay (INA)', tablas.uruguay?.filas.map(f => f.fecha).filter(Boolean).sort().at(-1));
