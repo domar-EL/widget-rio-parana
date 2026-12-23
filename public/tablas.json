@@ -86,9 +86,9 @@
    {
     "puerto": "Ita Ibate",
     "rio": "Paraná",
-    "altura": 7.06,
+    "altura": 7,
     "anterior": 7.28,
-    "fecha": "2026-12-23T09:00:00.000Z",
+    "fecha": "2026-12-23T13:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.9,
     "anterior": 7.85,
-    "fecha": "2026-12-23T11:00:00.000Z",
+    "fecha": "2026-12-23T13:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.4,
+    "altura": 9.45,
     "anterior": 9.17,
-    "fecha": "2026-12-23T09:00:00.000Z",
+    "fecha": "2026-12-23T12:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.88,
+    "altura": 8.89,
     "anterior": 8.78,
-    "fecha": "2026-12-23T11:00:00.000Z",
+    "fecha": "2026-12-23T12:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
