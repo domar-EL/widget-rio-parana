@@ -448,8 +448,8 @@
    {
     "puerto": "Federación",
     "rio": "Uruguay",
-    "altura": 0.31,
-    "anterior": null,
+    "altura": 32.56,
+    "anterior": 32.55,
     "fecha": "2026-12-23T03:00:00.000Z",
     "alerta": 3.9,
     "evac": 4.2
