@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.67,
     "anterior": 8.63,
-    "fecha": "2026-12-23T12:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.13,
     "anterior": 8.06,
-    "fecha": "2026-12-23T13:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.9,
     "anterior": 7.85,
-    "fecha": "2026-12-23T13:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.09,
+    "altura": 5.1,
     "anterior": 5.11,
-    "fecha": "2026-12-23T12:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -293,9 +293,9 @@
    {
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
-    "altura": 2.87,
+    "altura": 2.9,
     "anterior": 2.88,
-    "fecha": "2026-12-23T03:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8,
+    "altura": 8.05,
     "anterior": 7.81,
-    "fecha": "2026-12-23T12:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.53,
+    "altura": 8.54,
     "anterior": 8.4,
-    "fecha": "2026-12-23T12:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -439,9 +439,9 @@
    {
     "puerto": "Mocoretá",
     "rio": "Uruguay",
-    "altura": 7.36,
+    "altura": 7.43,
     "anterior": 7.34,
-    "fecha": "2026-12-23T03:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
    },
