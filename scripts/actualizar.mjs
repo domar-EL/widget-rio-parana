@@ -105,6 +105,9 @@ const tablas = JSON.parse(await readFile(TABLAS, 'utf8').catch(() => '{}'));
 
 try {
   const t = await cim('parana');
+  // A la madrugada el CIM puede publicar la tabla del día casi vacía: se conserva la anterior hasta que la complete.
+  const conAltura = t.filas.filter(c => num(c[2]) != null).length;
+  if (conAltura < (tablas.parana?.filas.length ?? 0) / 2) throw Error(`la tabla del CIM está incompleta (${conAltura} puertos con altura)`);
   const fecha = new Date(`${t.fecha}T00:00:00-03:00`).toISOString();
   tablas.parana = { fecha: t.fecha, filas: t.filas.map(c => ({ puerto: c[0], rio: c[1], altura: num(c[2]), anterior: num(c[5]), fecha, alerta: num(c[6]), evac: num(c[7]) })) };
 } catch (e) { fallo('Tabla del Paraná (CIM FICH-UNL)', e); }
