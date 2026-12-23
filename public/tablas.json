@@ -169,7 +169,7 @@
     "rio": "Paraná",
     "altura": 5.34,
     "anterior": 5.26,
-    "fecha": "2026-12-23T09:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.89,
+    "altura": 8.88,
     "anterior": 8.78,
-    "fecha": "2026-12-23T12:00:00.000Z",
+    "fecha": "2026-12-23T17:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
