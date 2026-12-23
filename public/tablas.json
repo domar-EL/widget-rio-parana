@@ -25,7 +25,7 @@
     "rio": "Paraná",
     "altura": 31.6,
     "anterior": 31.6,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -43,7 +43,7 @@
     "rio": "Paraná",
     "altura": 18.7,
     "anterior": 18.8,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -95,9 +95,9 @@
    {
     "puerto": "Itati",
     "rio": "Paraná",
-    "altura": 8.94,
+    "altura": 8.93,
     "anterior": 8.98,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.67,
     "anterior": 8.63,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.13,
     "anterior": 8.06,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T17:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.9,
     "anterior": 7.85,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T17:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -140,18 +140,18 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.74,
+    "altura": 6.75,
     "anterior": 6.55,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 5.94,
+    "altura": 5.98,
     "anterior": 5.74,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.08,
+    "altura": 7.1,
     "anterior": 7,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.63,
+    "altura": 5.65,
     "anterior": 5.49,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.13,
+    "altura": 9.15,
     "anterior": 8.98,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
