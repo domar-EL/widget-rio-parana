@@ -97,9 +97,9 @@
    {
     "puerto": "Federación",
     "rio": "Uruguay",
-    "altura": null,
+    "altura": 1.3,
     "anterior": null,
-    "fecha": null,
+    "fecha": "2026-12-13T03:00:00.000Z",
     "alerta": 3.9,
     "evac": 4.2
    },
