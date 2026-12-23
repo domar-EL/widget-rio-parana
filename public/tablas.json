@@ -380,6 +380,27 @@
     "altura": 3.38,
     "anterior": 3.18,
     "alerta": 3.5
+   },
+   {
+    "estacion": "Paso de las Piedras (R.P. 39)",
+    "rio": "Río Salado",
+    "altura": 5.76,
+    "anterior": 4.73,
+    "alerta": 5
+   },
+   {
+    "estacion": "San Justo (R.P. 2)",
+    "rio": "Río Salado",
+    "altura": 8.25,
+    "anterior": 7.53,
+    "alerta": 9
+   },
+   {
+    "estacion": "Emilia (R.P. 62)",
+    "rio": "Río Salado",
+    "altura": 4.42,
+    "anterior": 3.08,
+    "alerta": 4.5
    }
   ]
  },
