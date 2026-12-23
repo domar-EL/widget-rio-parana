@@ -122,9 +122,18 @@ const sf = tablas.parana?.filas.find(f => f.puerto === 'Santa Fe');
 const tSf = tablas.parana && new Date(`${tablas.parana.fecha}T00:00:00-03:00`).toISOString();
 if (sf?.altura != null && tSf > observaciones.at(-1).t) observaciones = [...observaciones, { t: tSf, v: sf.altura }].slice(-DIAS);
 
-// Durante el día: último registro de cada puerto en Prefectura ("11/NOV/26 - 1400"), que sube un hosting
-// en Argentina a fuentes/prefectura.json (ver donweb/). Antes llegaba solo la fila de Santa Fe ({santa_fe}).
-const fuentePf = JSON.parse(await readFile(new URL('../fuentes/prefectura.json', import.meta.url), 'utf8').catch(() => '{}'));
+// Durante el día: último registro de cada puerto en Prefectura ("11/NOV/26 - 1400"), que publica un hosting
+// en Argentina (ver donweb/). Se guarda en fuentes/prefectura.json: si el hosting no responde, sigue el último.
+// Antes llegaba solo la fila de Santa Fe ({santa_fe}).
+const PREFECTURA = new URL('../fuentes/prefectura.json', import.meta.url);
+try {
+  const r = await fetch('https://santafe.com.ar/widget-rios/prefectura.json', { signal: AbortSignal.timeout(30_000) });
+  if (!r.ok) throw (r.status === 404 ? formato : Error)(`santafe.com.ar respondió ${r.status}`);
+  const nuevo = await r.text();
+  if (!JSON.parse(nuevo).filas?.length) throw formato('el archivo de Prefectura no trajo filas');
+  await writeFile(PREFECTURA, nuevo.trimEnd() + '\n');
+} catch (e) { fallo('Prefectura (santafe.com.ar, ver donweb/)', e); }
+const fuentePf = JSON.parse(await readFile(PREFECTURA, 'utf8').catch(() => '{}'));
 const prefectura = new Map((fuentePf.filas ?? [fuentePf.santa_fe].filter(Boolean)).map(c => {
   const m = c[5]?.match(/(\d{2})\/(\S{3})\/(\d{2}) - (\d{2})(\d{2})/);
   const t = m && MESES[m[2]] && new Date(`20${m[3]}-${String(MESES[m[2]]).padStart(2, '0')}-${m[1]}T${m[4]}:${m[5]}:00-03:00`).toISOString();
