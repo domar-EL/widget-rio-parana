@@ -430,9 +430,9 @@
    {
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
-    "altura": 6,
+    "altura": 6.04,
     "anterior": 5.85,
-    "fecha": "2026-12-23T03:00:00.000Z",
+    "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
    },
