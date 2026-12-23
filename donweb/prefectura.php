@@ -1,9 +1,10 @@
 <?php
 // Prefectura no responde a GitHub ni a Cloudflare, pero sí desde Argentina. Esta tarea corre en un
-// hosting de Donweb (tarea programada): baja la tabla de alturas y la publica en
-// https://santafe.com.ar/widget-rios/prefectura.json, de donde la lee scripts/actualizar.mjs.
-// No usa ningún token. Instalación: ver donweb/LEEME.md.
-$ARCHIVO = dirname(dirname(__DIR__)) . '/public_html/widget-rios/prefectura.json';
+// hosting de Donweb (tarea programada, cada 30 minutos): baja la tabla de alturas y, si cambió, se la
+// pasa al Action, que la guarda en fuentes/prefectura.json.
+// El token de GitHub va en token.txt, al lado de este archivo. Instalación: ver donweb/LEEME.md.
+$API = 'https://api.github.com/repos/domar-EL/widget-rio-parana';
+$ARCHIVO = 'fuentes/prefectura.json';
 date_default_timezone_set('America/Argentina/Buenos_Aires');
 // El panel descarta la salida de las tareas programadas: todo, también los errores de PHP, va a prefectura.log.
 ini_set('log_errors', '1');
@@ -45,8 +46,17 @@ foreach ($filas[1] as $tr) {
 if ($santaFe === null) fallar('Prefectura: no está la fila de Santa Fe');
 $nuevo = '{"filas": [' . implode(', ', $todas) . ']}';
 
-// Se escribe aparte y se renombra, para que GitHub nunca lea un archivo a medias.
-if (@file_get_contents($ARCHIVO) === $nuevo) exit(0);
-if (!is_dir(dirname($ARCHIVO)) && !mkdir(dirname($ARCHIVO), 0755, true)) fallar('No se pudo crear ' . dirname($ARCHIVO));
-if (file_put_contents("$ARCHIVO.tmp", $nuevo) !== strlen($nuevo) || !rename("$ARCHIVO.tmp", $ARCHIVO)) fallar("No se pudo escribir $ARCHIVO");
-anotar('publicado: ' . count($todas) . " puertos; Santa Fe $santaFe");
+$token = @file_get_contents(__DIR__ . '/token.txt');
+if (!$token) fallar('Falta token.txt');
+$token = trim($token);
+if (!preg_match('/^[A-Za-z0-9_]+$/', $token)) fallar('token.txt tiene que tener solo el token, en texto plano (no un documento de TextEdit)');
+$encabezados = array('Authorization: Bearer ' . $token, 'X-GitHub-Api-Version: 2022-11-28');
+list($codigo, $actual) = pedir("$API/contents/$ARCHIVO", array(CURLOPT_HTTPHEADER => array_merge($encabezados, array('Accept: application/vnd.github.raw'))));
+if ($codigo == 200 && rtrim($actual, "\n") === $nuevo) exit(0);
+
+list($codigo, $respuesta) = pedir("$API/actions/workflows/actualizar.yml/dispatches", array(
+    CURLOPT_HTTPHEADER => array_merge($encabezados, array('Accept: application/vnd.github+json')),
+    CURLOPT_POSTFIELDS => json_encode(array('ref' => 'main', 'inputs' => array('prefectura' => $nuevo))),
+));
+if ($codigo != 204) fallar("GitHub respondió $codigo: " . substr($respuesta, 0, 200));
+anotar('subido: ' . count($todas) . " puertos; Santa Fe $santaFe");

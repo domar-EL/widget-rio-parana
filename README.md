@@ -9,8 +9,8 @@ Puerto de Santa Fe, los niveles de alerta y evacuación, y los últimos 30 días
 - `disparador/` — Worker de Cloudflare que dispara ese Action cada 30 minutos (el cron de GitHub
   se atrasa horas; queda como respaldo). Usa el secreto `GITHUB_TOKEN`: token fine-grained con
   acceso solo a este repo y permiso Actions: write. Publicar con `npx wrangler deploy` desde `disparador/`.
-- `donweb/` — tarea de un hosting de Donweb en Argentina que publica en santafe.com.ar la tabla de alturas de
-  Prefectura; el Action la lee y la guarda en `fuentes/prefectura.json` (Prefectura no responde a GitHub). Así el
+- `donweb/` — tarea de un hosting de Donweb en Argentina que le pasa al Action la tabla de alturas de
+  Prefectura, que la guarda en `fuentes/prefectura.json` (Prefectura no responde a GitHub). Así el
   widget de Santa Fe y las tablas del Paraná y del Uruguay muestran el último registro del día y no solo
   la lectura de las 0:00. Ver `donweb/LEEME.md`. `mac/` y `linux/` hacían lo mismo solo para Santa Fe.
 
