@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.69,
+    "altura": 4.74,
     "anterior": 4.8,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.1,
+    "altura": 5.11,
     "anterior": 5.11,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T18:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
