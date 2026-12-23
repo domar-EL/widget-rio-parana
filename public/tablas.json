@@ -25,7 +25,7 @@
     "rio": "Paraná",
     "altura": 31.6,
     "anterior": 31.6,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -43,7 +43,7 @@
     "rio": "Paraná",
     "altura": 18.7,
     "anterior": 18.8,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7.28,
-    "fecha": "2026-12-23T19:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.93,
     "anterior": 8.98,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -140,18 +140,18 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.75,
+    "altura": 6.77,
     "anterior": 6.55,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 5.98,
+    "altura": 6.02,
     "anterior": 5.74,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.1,
+    "altura": 7.12,
     "anterior": 7,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -223,16 +223,16 @@
     "rio": "Paraná",
     "altura": 5.49,
     "anterior": 5.31,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.65,
+    "altura": 5.68,
     "anterior": 5.49,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.11,
     "anterior": 5.11,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -266,9 +266,9 @@
    {
     "puerto": "Villa Constitución",
     "rio": "Paraná",
-    "altura": 4.13,
+    "altura": 4.15,
     "anterior": 4.11,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -329,18 +329,18 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.48,
+    "altura": 9.54,
     "anterior": 9.17,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.05,
+    "altura": 8.07,
     "anterior": 7.81,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.54,
     "anterior": 8.4,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-23T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -358,7 +358,7 @@
     "rio": "Paraguay",
     "altura": 8.88,
     "anterior": 8.78,
-    "fecha": "2026-12-23T17:00:00.000Z",
+    "fecha": "2026-12-23T20:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
