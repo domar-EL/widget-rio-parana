@@ -43,7 +43,7 @@
     "rio": "Paraná",
     "altura": 18.7,
     "anterior": 18.7,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.77,
     "anterior": 4.68,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7.1,
-    "fecha": "2026-12-24T07:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.86,
     "anterior": 8.96,
-    "fecha": "2026-12-24T05:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.66,
     "anterior": 8.66,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.13,
     "anterior": 8.12,
-    "fecha": "2026-12-24T07:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.91,
     "anterior": 7.91,
-    "fecha": "2026-12-24T07:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -140,27 +140,27 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.83,
+    "altura": 6.85,
     "anterior": 6.71,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.11,
+    "altura": 6.12,
     "anterior": 5.88,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.79,
+    "altura": 5.81,
     "anterior": 5.57,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.08,
     "anterior": 6.07,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -205,7 +205,7 @@
     "rio": "Paraná",
     "altura": 5.89,
     "anterior": 5.78,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.5,
+    "altura": 5.51,
     "anterior": 5.44,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -268,7 +268,7 @@
     "rio": "Paraná",
     "altura": 4.15,
     "anterior": 4.13,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.21,
+    "altura": 9.23,
     "anterior": 9.08,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -338,9 +338,9 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.1,
+    "altura": 8.13,
     "anterior": 7.98,
-    "fecha": "2026-12-24T05:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.52,
     "anterior": 8.52,
-    "fecha": "2026-12-24T05:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
