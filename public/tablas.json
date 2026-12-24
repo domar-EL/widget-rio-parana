@@ -167,18 +167,18 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.39,
+    "altura": 5.4,
     "anterior": 5.33,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.16,
+    "altura": 7.17,
     "anterior": 7.04,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.65,
+    "altura": 9.67,
     "anterior": 9.4,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
