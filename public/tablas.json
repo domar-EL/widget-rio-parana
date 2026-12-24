@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.86,
     "anterior": 8.96,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.81,
+    "altura": 5.82,
     "anterior": 5.57,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.69,
     "anterior": 5.58,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.13,
     "anterior": 7.98,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.52,
     "anterior": 8.52,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
