@@ -105,8 +105,8 @@
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
     "altura": 8.66,
-    "anterior": 8.63,
-    "fecha": "2026-12-24T00:00:00.000Z",
+    "anterior": 8.66,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -114,8 +114,8 @@
     "puerto": "Corrientes",
     "rio": "Paraná",
     "altura": 8.13,
-    "anterior": 8.06,
-    "fecha": "2026-12-24T01:00:00.000Z",
+    "anterior": 8.12,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -123,8 +123,8 @@
     "puerto": "Barranqueras",
     "rio": "Paraná",
     "altura": 7.91,
-    "anterior": 7.85,
-    "fecha": "2026-12-24T01:00:00.000Z",
+    "anterior": 7.91,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.35,
-    "anterior": 5.26,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "altura": 5.37,
+    "anterior": 5.33,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
