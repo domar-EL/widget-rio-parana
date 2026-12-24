@@ -43,7 +43,7 @@
     "rio": "Paraná",
     "altura": 18.7,
     "anterior": 18.8,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.74,
+    "altura": 4.75,
     "anterior": 4.8,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.72,
+    "altura": 5.75,
     "anterior": 5.43,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.12,
+    "altura": 7.13,
     "anterior": 7,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.38,
+    "altura": 5.4,
     "anterior": 5.25,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.11,
     "anterior": 5.11,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.17,
+    "altura": 9.19,
     "anterior": 8.98,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -431,7 +431,7 @@
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
     "altura": 6.04,
-    "anterior": 5.85,
+    "anterior": 5.95,
     "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
@@ -440,7 +440,7 @@
     "puerto": "Mocoretá",
     "rio": "Uruguay",
     "altura": 7.43,
-    "anterior": 7.34,
+    "anterior": 7.24,
     "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
@@ -467,7 +467,7 @@
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
     "altura": 32.5,
-    "anterior": 32.45,
+    "anterior": 32.34,
     "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
@@ -476,7 +476,7 @@
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
     "altura": 13.52,
-    "anterior": 13.07,
+    "anterior": 13,
     "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
@@ -485,7 +485,7 @@
     "puerto": "Concordia",
     "rio": "Uruguay",
     "altura": 10.6,
-    "anterior": 10.04,
+    "anterior": 9.97,
     "fecha": "2026-12-23T15:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
