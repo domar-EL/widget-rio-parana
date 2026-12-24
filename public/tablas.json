@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.86,
     "anterior": 8.96,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -178,7 +178,7 @@
     "rio": "San Javier",
     "altura": 7.18,
     "anterior": 7.04,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.43,
+    "altura": 5.44,
     "anterior": 5.3,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.69,
     "anterior": 5.58,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.16,
     "anterior": 5.09,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -394,6 +394,34 @@
     "altura": 8.34,
     "anterior": 8.25,
     "alerta": 9
+   },
+   {
+    "estacion": "Emilia (R.P. 62)",
+    "rio": "Río Salado",
+    "altura": 4.53,
+    "anterior": 4.42,
+    "alerta": 4.5
+   },
+   {
+    "estacion": "Cululú (R.P. 50-s)",
+    "rio": "Arroyo Cululú",
+    "altura": 2.87,
+    "anterior": 3.15,
+    "alerta": 4
+   },
+   {
+    "estacion": "Recreo (R.P. 70)",
+    "rio": "Río Salado",
+    "altura": 3.3,
+    "anterior": 3.46,
+    "alerta": 4.7
+   },
+   {
+    "estacion": "Santo Tomé",
+    "rio": "Río Salado",
+    "altura": 5.54,
+    "anterior": 5.51,
+    "alerta": 4.7
    }
   ]
  },
