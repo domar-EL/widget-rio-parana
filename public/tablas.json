@@ -34,7 +34,7 @@
     "rio": "Paraná",
     "altura": 23.45,
     "anterior": 23.5,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 23,
     "evac": 25
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.37,
+    "altura": 5.39,
     "anterior": 5.33,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.62,
+    "altura": 9.65,
     "anterior": 9.4,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
