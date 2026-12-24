@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 33,
     "anterior": 33,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.66,
     "anterior": 8.66,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,27 +140,27 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.8,
+    "altura": 6.83,
     "anterior": 6.71,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.07,
+    "altura": 6.11,
     "anterior": 5.88,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.77,
+    "altura": 5.79,
     "anterior": 5.57,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.13,
-    "anterior": 7,
-    "fecha": "2026-12-24T00:00:00.000Z",
+    "altura": 7.15,
+    "anterior": 7.04,
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.41,
+    "altura": 5.42,
     "anterior": 5.3,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.68,
+    "altura": 5.69,
     "anterior": 5.58,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.59,
+    "altura": 9.62,
     "anterior": 9.4,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T06:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
