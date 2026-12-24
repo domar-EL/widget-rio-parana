@@ -33,8 +33,8 @@
     "puerto": "Eldorado",
     "rio": "Paraná",
     "altura": 23.45,
-    "anterior": 23.9,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "anterior": 23.5,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 23,
     "evac": 25
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.75,
-    "anterior": 4.8,
-    "fecha": "2026-12-24T00:00:00.000Z",
+    "altura": 4.77,
+    "anterior": 4.68,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
