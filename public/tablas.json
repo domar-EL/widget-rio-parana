@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.42,
+    "altura": 5.43,
     "anterior": 5.3,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.69,
     "anterior": 5.58,
-    "fecha": "2026-12-24T06:00:00.000Z",
+    "fecha": "2026-12-24T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
