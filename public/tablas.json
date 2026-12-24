@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.68,
+    "altura": 6.7,
     "anterior": 6.6,
-    "fecha": "2026-12-24T07:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.15,
+    "altura": 5.16,
     "anterior": 5.09,
-    "fecha": "2026-12-24T12:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.48,
+    "altura": 3.49,
     "anterior": 3.46,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -448,18 +448,18 @@
    {
     "puerto": "Federación",
     "rio": "Uruguay",
-    "altura": 0.69,
+    "altura": 1.05,
     "anterior": 32.56,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 3.9,
     "evac": 4.2
    },
    {
     "puerto": "Federación Embalse",
     "rio": "Uruguay",
-    "altura": 32.94,
+    "altura": 33.3,
     "anterior": 32.56,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": null,
     "evac": null
    },
