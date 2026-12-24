@@ -430,18 +430,18 @@
    {
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
-    "altura": 6.04,
-    "anterior": 5.95,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "altura": 6.06,
+    "anterior": 6,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
    },
    {
     "puerto": "Mocoretá",
     "rio": "Uruguay",
-    "altura": 7.43,
-    "anterior": 7.24,
-    "fecha": "2026-12-23T15:00:00.000Z",
+    "altura": 7.74,
+    "anterior": 7.36,
+    "fecha": "2026-12-24T03:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
    },
