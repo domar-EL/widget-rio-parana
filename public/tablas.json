@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.13,
+    "altura": 8.12,
     "anterior": 8.12,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T11:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 4.95,
+    "altura": 5.01,
     "anterior": 4.89,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T11:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
