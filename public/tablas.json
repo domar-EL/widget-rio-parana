@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.77,
     "anterior": 4.68,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.66,
     "anterior": 8.66,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.85,
+    "altura": 6.86,
     "anterior": 6.71,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.23,
+    "altura": 9.24,
     "anterior": 9.08,
-    "fecha": "2026-12-24T09:00:00.000Z",
+    "fecha": "2026-12-24T12:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
