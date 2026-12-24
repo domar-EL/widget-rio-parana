@@ -5,9 +5,9 @@
    {
     "puerto": "Andresito",
     "rio": "Iguazú",
-    "altura": 1.9,
+    "altura": 1.8,
     "anterior": 2,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 10.5,
     "evac": 13.5
    },
@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 32.8,
     "anterior": 33,
-    "fecha": "2026-12-24T12:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -68,9 +68,9 @@
    {
     "puerto": "Posadas",
     "rio": "Paraná",
-    "altura": 10.17,
+    "altura": 10.23,
     "anterior": 10.05,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.91,
     "anterior": 7.91,
-    "fecha": "2026-12-24T13:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -338,9 +338,9 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.13,
+    "altura": 8.15,
     "anterior": 7.98,
-    "fecha": "2026-12-24T12:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.52,
     "anterior": 8.52,
-    "fecha": "2026-12-24T12:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -484,9 +484,9 @@
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 10.76,
+    "altura": 10.8,
     "anterior": 10.44,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
