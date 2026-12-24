@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 33,
     "anterior": 33,
-    "fecha": "2026-12-23T18:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7.28,
-    "fecha": "2026-12-23T23:00:00.000Z",
+    "fecha": "2026-12-24T01:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
