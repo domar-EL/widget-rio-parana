@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.67,
+    "altura": 8.68,
     "anterior": 8.66,
-    "fecha": "2026-12-24T18:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.42,
+    "altura": 5.43,
     "anterior": 5.33,
-    "fecha": "2026-12-24T18:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -293,9 +293,9 @@
    {
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
-    "altura": 2.91,
+    "altura": 2.9,
     "anterior": 2.87,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-24T15:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.71,
+    "altura": 9.74,
     "anterior": 9.4,
-    "fecha": "2026-12-24T18:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
