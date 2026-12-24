@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 18.7,
+    "altura": 18.68,
     "anterior": 18.7,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.12,
+    "altura": 8.13,
     "anterior": 8.12,
-    "fecha": "2026-12-24T17:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
