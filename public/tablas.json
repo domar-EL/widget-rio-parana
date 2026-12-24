@@ -25,7 +25,7 @@
     "rio": "Paraná",
     "altura": 31.6,
     "anterior": 31.6,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -95,18 +95,18 @@
    {
     "puerto": "Itati",
     "rio": "Paraná",
-    "altura": 8.93,
+    "altura": 8.91,
     "anterior": 8.98,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.67,
+    "altura": 8.66,
     "anterior": 8.63,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.13,
     "anterior": 8.06,
-    "fecha": "2026-12-23T19:00:00.000Z",
+    "fecha": "2026-12-23T23:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,18 +140,18 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.77,
+    "altura": 6.78,
     "anterior": 6.55,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.02,
+    "altura": 6.05,
     "anterior": 5.74,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.68,
     "anterior": 5.49,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.54,
+    "altura": 9.56,
     "anterior": 9.17,
-    "fecha": "2026-12-23T21:00:00.000Z",
+    "fecha": "2026-12-24T00:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
