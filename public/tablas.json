@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.7,
+    "altura": 6.71,
     "anterior": 6.6,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T19:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.69,
+    "altura": 9.71,
     "anterior": 9.4,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T18:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
