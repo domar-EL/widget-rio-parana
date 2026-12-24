@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7.1,
-    "fecha": "2026-12-24T19:00:00.000Z",
+    "fecha": "2026-12-24T23:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.13,
     "anterior": 8.12,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-24T23:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.91,
     "anterior": 7.91,
-    "fecha": "2026-12-24T19:00:00.000Z",
+    "fecha": "2026-12-24T23:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.44,
+    "altura": 5.45,
     "anterior": 5.3,
-    "fecha": "2026-12-24T18:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -486,7 +486,7 @@
     "rio": "Uruguay",
     "altura": 11.16,
     "anterior": 10.44,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-24T23:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
