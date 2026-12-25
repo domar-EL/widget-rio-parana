@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.68,
     "anterior": 8.66,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -141,8 +141,8 @@
     "puerto": "Bella Vista",
     "rio": "Paraná",
     "altura": 6.95,
-    "anterior": 6.71,
-    "fecha": "2026-12-25T00:00:00.000Z",
+    "anterior": 6.85,
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -167,18 +167,18 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.46,
+    "altura": 5.49,
     "anterior": 5.37,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.2,
+    "altura": 7.21,
     "anterior": 7.15,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.3,
+    "altura": 9.31,
     "anterior": 9.23,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
