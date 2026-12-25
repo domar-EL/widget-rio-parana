@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.8,
     "anterior": 4.77,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.69,
     "anterior": 5.69,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -240,8 +240,8 @@
     "puerto": "Victoria",
     "rio": "Paraná",
     "altura": 5.16,
-    "anterior": 5.09,
-    "fecha": "2026-12-25T00:00:00.000Z",
+    "anterior": 5.15,
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
