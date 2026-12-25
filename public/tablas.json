@@ -23,9 +23,9 @@
    {
     "puerto": "Libertad",
     "rio": "Paraná",
-    "altura": 31.6,
+    "altura": 29.9,
     "anterior": 31.6,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T15:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.83,
+    "altura": 4.86,
     "anterior": 4.77,
-    "fecha": "2026-12-25T12:00:00.000Z",
+    "fecha": "2026-12-25T15:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.22,
+    "altura": 7.23,
     "anterior": 7.15,
-    "fecha": "2026-12-25T12:00:00.000Z",
+    "fecha": "2026-12-25T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.48,
+    "altura": 5.49,
     "anterior": 5.43,
-    "fecha": "2026-12-25T12:00:00.000Z",
+    "fecha": "2026-12-25T15:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 2.64,
+    "altura": 2.7,
     "anterior": 2.42,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T15:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
