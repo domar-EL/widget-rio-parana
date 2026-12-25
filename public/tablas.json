@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-25T06:00:00.000Z",
+    "fecha": "2026-12-25T09:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -131,9 +131,9 @@
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.71,
+    "altura": 6.72,
     "anterior": 6.68,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T07:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 6.95,
     "anterior": 6.85,
-    "fecha": "2026-12-25T06:00:00.000Z",
+    "fecha": "2026-12-25T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -239,18 +239,18 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.16,
+    "altura": 5.18,
     "anterior": 5.15,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T09:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
    {
     "puerto": "San Lorenzo",
     "rio": "Paraná",
-    "altura": 5.35,
+    "altura": 5.36,
     "anterior": 5.24,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T09:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.88,
-    "anterior": 8.89,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "altura": 8.89,
+    "anterior": 8.88,
+    "fecha": "2026-12-25T09:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
