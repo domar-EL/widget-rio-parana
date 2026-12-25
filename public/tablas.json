@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "filas": [
    {
     "puerto": "Andresito",
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.13,
+    "altura": 8.14,
     "anterior": 8.13,
-    "fecha": "2026-12-25T07:00:00.000Z",
+    "fecha": "2026-12-25T11:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.95,
+    "altura": 6.96,
     "anterior": 6.85,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -178,7 +178,7 @@
     "rio": "San Javier",
     "altura": 7.22,
     "anterior": 7.15,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.47,
+    "altura": 5.48,
     "anterior": 5.43,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.7,
+    "altura": 5.71,
     "anterior": 5.69,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-24T03:00:00.000Z",
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -365,62 +365,62 @@
   ]
  },
  "salado": {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "filas": [
    {
     "estacion": "Tostado (R.N. 95)",
     "rio": "Río Salado",
-    "altura": 3.66,
-    "anterior": 3.63,
+    "altura": 3.67,
+    "anterior": 3.66,
     "alerta": 4
    },
    {
     "estacion": "Calchaquí (R.P. 38)",
     "rio": "Río Calchaquí",
-    "altura": 2.63,
-    "anterior": 3.38,
+    "altura": 3.55,
+    "anterior": 2.63,
     "alerta": 3.5
    },
    {
     "estacion": "Paso de las Piedras (R.P. 39)",
     "rio": "Río Salado",
-    "altura": 5.99,
-    "anterior": 5.76,
+    "altura": 6.08,
+    "anterior": 5.99,
     "alerta": 5
    },
    {
     "estacion": "San Justo (R.P. 2)",
     "rio": "Río Salado",
-    "altura": 8.34,
-    "anterior": 8.25,
+    "altura": 8.44,
+    "anterior": 8.34,
     "alerta": 9
    },
    {
     "estacion": "Emilia (R.P. 62)",
     "rio": "Río Salado",
-    "altura": 4.53,
-    "anterior": 4.42,
+    "altura": 4.46,
+    "anterior": 4.53,
     "alerta": 4.5
    },
    {
     "estacion": "Cululú (R.P. 50-s)",
     "rio": "Arroyo Cululú",
-    "altura": 2.87,
-    "anterior": 3.15,
+    "altura": 2.8,
+    "anterior": 2.87,
     "alerta": 4
    },
    {
     "estacion": "Recreo (R.P. 70)",
     "rio": "Río Salado",
-    "altura": 3.3,
-    "anterior": 3.46,
+    "altura": 4.01,
+    "anterior": 3.3,
     "alerta": 4.7
    },
    {
     "estacion": "Santo Tomé",
     "rio": "Río Salado",
-    "altura": 5.54,
-    "anterior": 5.51,
+    "altura": 5.64,
+    "anterior": 5.54,
     "alerta": 4.7
    }
   ]
