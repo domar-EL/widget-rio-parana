@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 31.55,
+    "altura": 31.4,
     "anterior": 33,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 18.6,
+    "altura": 18.5,
     "anterior": 18.7,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -97,16 +97,16 @@
     "rio": "Paraná",
     "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.69,
+    "altura": 8.71,
     "anterior": 8.66,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.15,
     "anterior": 8.13,
-    "fecha": "2026-12-25T19:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.92,
     "anterior": 7.91,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 6.98,
     "anterior": 6.85,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.01,
+    "altura": 6.03,
     "anterior": 5.81,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.23,
+    "altura": 7.24,
     "anterior": 7.15,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.13,
     "anterior": 6.08,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,18 +203,18 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 5.92,
+    "altura": 5.94,
     "anterior": 5.89,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.5,
+    "altura": 5.51,
     "anterior": 5.43,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -223,7 +223,7 @@
     "rio": "Paraná",
     "altura": 5.61,
     "anterior": 5.51,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -268,7 +268,7 @@
     "rio": "Paraná",
     "altura": 4.15,
     "anterior": 4.15,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 1.51,
+    "altura": 3.53,
     "anterior": 3.48,
-    "fecha": "2026-12-25T16:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.39,
     "anterior": 8.13,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.55,
     "anterior": 8.52,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -493,9 +493,9 @@
    {
     "puerto": "Colón",
     "rio": "Uruguay",
-    "altura": 7.18,
+    "altura": 7.26,
     "anterior": 6.64,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
