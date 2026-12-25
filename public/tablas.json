@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.8,
     "anterior": 4.68,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.68,
     "anterior": 8.66,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.93,
+    "altura": 6.95,
     "anterior": 6.71,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.89,
+    "altura": 5.92,
     "anterior": 5.57,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -178,7 +178,7 @@
     "rio": "San Javier",
     "altura": 7.19,
     "anterior": 7.04,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -214,7 +214,7 @@
     "rio": "Paraná",
     "altura": 5.45,
     "anterior": 5.3,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.69,
     "anterior": 5.58,
-    "fecha": "2026-12-24T21:00:00.000Z",
+    "fecha": "2026-12-25T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -268,7 +268,7 @@
     "rio": "Paraná",
     "altura": 4.15,
     "anterior": 4.13,
-    "fecha": "2026-12-24T15:00:00.000Z",
+    "fecha": "2026-12-24T21:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
