@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 32.7,
+    "altura": 32.3,
     "anterior": 33,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-25T11:00:00.000Z",
+    "fecha": "2026-12-25T13:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.68,
+    "altura": 8.69,
     "anterior": 8.66,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -122,16 +122,16 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 7.91,
+    "altura": 7.92,
     "anterior": 7.91,
-    "fecha": "2026-12-25T11:00:00.000Z",
+    "fecha": "2026-12-25T13:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.71,
+    "altura": 6.73,
     "anterior": 6.68,
     "fecha": "2026-12-25T11:00:00.000Z",
     "alerta": 6.5,
@@ -329,27 +329,27 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.84,
+    "altura": 9.86,
     "anterior": 9.62,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.2,
+    "altura": 8.24,
     "anterior": 8.13,
-    "fecha": "2026-12-25T06:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.56,
+    "altura": 8.58,
     "anterior": 8.52,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 5.55,
+    "altura": 5.58,
     "anterior": 5.1,
-    "fecha": "2026-12-25T11:00:00.000Z",
+    "fecha": "2026-12-25T13:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
