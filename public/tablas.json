@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.86,
     "anterior": 4.77,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.69,
     "anterior": 8.66,
-    "fecha": "2026-12-25T12:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 6.97,
+    "altura": 6.98,
     "anterior": 6.85,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6,
+    "altura": 6.01,
     "anterior": 5.81,
-    "fecha": "2026-12-25T14:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.49,
+    "altura": 5.5,
     "anterior": 5.43,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.71,
+    "altura": 5.73,
     "anterior": 5.69,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
