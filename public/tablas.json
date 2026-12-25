@@ -43,7 +43,7 @@
     "rio": "Paraná",
     "altura": 18.6,
     "anterior": 18.7,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T11:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.91,
     "anterior": 7.91,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T11:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.3,
     "anterior": 6.12,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.18,
     "anterior": 5.15,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "fecha": "2026-12-25T12:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.31,
+    "altura": 9.32,
     "anterior": 9.23,
-    "fecha": "2026-12-25T06:00:00.000Z",
+    "fecha": "2026-12-25T11:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
