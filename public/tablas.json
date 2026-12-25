@@ -132,8 +132,8 @@
     "puerto": "Empedrado",
     "rio": "Paraná",
     "altura": 6.71,
-    "anterior": 6.6,
-    "fecha": "2026-12-24T23:00:00.000Z",
+    "anterior": 6.68,
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.45,
-    "anterior": 5.33,
-    "fecha": "2026-12-25T00:00:00.000Z",
+    "altura": 5.46,
+    "anterior": 5.37,
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5,
-    "anterior": 4.89,
-    "fecha": "2026-12-24T23:00:00.000Z",
+    "altura": 5.01,
+    "anterior": 4.95,
+    "fecha": "2026-12-25T05:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -502,18 +502,18 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 5.42,
+    "altura": 5.44,
     "anterior": 5.1,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T05:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 4.25,
+    "altura": 4.27,
     "anterior": 4.02,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T05:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
