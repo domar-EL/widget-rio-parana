@@ -149,18 +149,18 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.27,
+    "altura": 6.29,
     "anterior": 6.12,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 5.95,
+    "altura": 5.97,
     "anterior": 5.81,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-25T06:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
