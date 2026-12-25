@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 31.8,
+    "altura": 31.55,
     "anterior": 33,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T19:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.15,
     "anterior": 8.13,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T19:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -178,7 +178,7 @@
     "rio": "San Javier",
     "altura": 7.23,
     "anterior": 7.15,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.33,
+    "altura": 9.35,
     "anterior": 9.23,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -329,18 +329,18 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 9.88,
+    "altura": 9.9,
     "anterior": 9.62,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.3,
+    "altura": 8.39,
     "anterior": 8.13,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.55,
     "anterior": 8.52,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-25T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -486,7 +486,7 @@
     "rio": "Uruguay",
     "altura": 11.34,
     "anterior": 10.76,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T19:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 5.62,
+    "altura": 5.66,
     "anterior": 5.1,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T19:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
