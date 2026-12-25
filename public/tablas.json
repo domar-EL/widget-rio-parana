@@ -25,7 +25,7 @@
     "rio": "Paraná",
     "altura": 31.6,
     "anterior": 31.6,
-    "fecha": "2026-12-25T00:00:00.000Z",
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -312,8 +312,8 @@
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
     "altura": 9.3,
-    "anterior": 9.08,
-    "fecha": "2026-12-25T00:00:00.000Z",
+    "anterior": 9.23,
+    "fecha": "2026-12-25T03:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
