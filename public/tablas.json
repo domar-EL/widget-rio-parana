@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-25T19:00:00.000Z",
+    "fecha": "2026-12-25T23:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.15,
+    "altura": 8.16,
     "anterior": 8.13,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "fecha": "2026-12-25T23:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.37,
+    "altura": 6.4,
     "anterior": 6.12,
-    "fecha": "2026-12-25T18:00:00.000Z",
+    "fecha": "2026-12-25T21:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.01,
+    "altura": 5.03,
     "anterior": 4.95,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-25T23:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -484,9 +484,9 @@
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 11.34,
+    "altura": 11.68,
     "anterior": 10.76,
-    "fecha": "2026-12-25T19:00:00.000Z",
+    "fecha": "2026-12-25T23:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 5.66,
+    "altura": 5.74,
     "anterior": 5.1,
-    "fecha": "2026-12-25T19:00:00.000Z",
+    "fecha": "2026-12-25T23:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
