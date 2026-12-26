@@ -59,9 +59,9 @@
    {
     "puerto": "Santa Ana",
     "rio": "Paraná",
-    "altura": 10.27,
-    "anterior": 10.16,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "altura": 10.3,
+    "anterior": 10.27,
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.91,
-    "anterior": 8.88,
-    "fecha": "2026-12-26T01:00:00.000Z",
+    "altura": 8.92,
+    "anterior": 8.89,
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
