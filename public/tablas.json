@@ -25,7 +25,7 @@
     "rio": "Paraná",
     "altura": 29.9,
     "anterior": 31.6,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 17.95,
+    "altura": 17.9,
     "anterior": 18.6,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.81,
     "anterior": 8.83,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.17,
     "anterior": 8.14,
-    "fecha": "2026-12-26T11:00:00.000Z",
+    "fecha": "2026-12-26T13:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.18,
+    "altura": 5.2,
     "anterior": 5.18,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -486,7 +486,7 @@
     "rio": "Uruguay",
     "altura": 11.7,
     "anterior": 10.76,
-    "fecha": "2026-12-26T10:00:00.000Z",
+    "fecha": "2026-12-26T09:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
