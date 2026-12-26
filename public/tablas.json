@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 31.4,
+    "altura": 31.2,
     "anterior": 32.7,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.84,
+    "altura": 4.78,
     "anterior": 4.8,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.66,
+    "altura": 5.67,
     "anterior": 5.49,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10,
+    "altura": 10.04,
     "anterior": 9.84,
-    "fecha": "2026-12-26T06:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
