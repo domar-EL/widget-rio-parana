@@ -69,8 +69,8 @@
     "puerto": "Posadas",
     "rio": "Paraná",
     "altura": 10.28,
-    "anterior": 10.17,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "anterior": 10.26,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -78,8 +78,8 @@
     "puerto": "Ituzaingó",
     "rio": "Paraná",
     "altura": 4.84,
-    "anterior": 4.77,
-    "fecha": "2026-12-26T00:00:00.000Z",
+    "anterior": 4.8,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
