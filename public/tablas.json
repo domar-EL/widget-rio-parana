@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.01,
     "anterior": 7.91,
-    "fecha": "2026-12-26T13:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.48,
+    "altura": 6.5,
     "anterior": 6.3,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -185,18 +185,18 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.12,
+    "altura": 6.13,
     "anterior": 6.13,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
    {
     "puerto": "Santa Elena",
     "rio": "Paraná",
-    "altura": 6.11,
+    "altura": 6.14,
     "anterior": 6.1,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 6.9,
     "evac": 7.25
    },
@@ -205,7 +205,7 @@
     "rio": "Paraná",
     "altura": 5.98,
     "anterior": 5.92,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
