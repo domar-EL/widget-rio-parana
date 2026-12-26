@@ -431,7 +431,7 @@
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
     "altura": 5.96,
-    "anterior": 6.06,
+    "anterior": 6,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
@@ -440,7 +440,7 @@
     "puerto": "Mocoretá",
     "rio": "Uruguay",
     "altura": 8.82,
-    "anterior": 7.74,
+    "anterior": 8.24,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
@@ -458,7 +458,7 @@
     "puerto": "Federación Embalse",
     "rio": "Uruguay",
     "altura": 34.48,
-    "anterior": 32.94,
+    "anterior": 34.03,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": null,
     "evac": null
@@ -467,7 +467,7 @@
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
     "altura": 34.32,
-    "anterior": 32.86,
+    "anterior": 33.94,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
@@ -476,7 +476,7 @@
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
     "altura": 14.79,
-    "anterior": 13.79,
+    "anterior": 14.55,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
@@ -485,7 +485,7 @@
     "puerto": "Concordia",
     "rio": "Uruguay",
     "altura": 11.84,
-    "anterior": 10.76,
+    "anterior": 11.34,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
@@ -494,7 +494,7 @@
     "puerto": "Colón",
     "rio": "Uruguay",
     "altura": 7.76,
-    "anterior": 6.64,
+    "anterior": 7.24,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
@@ -503,7 +503,7 @@
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
     "altura": 6.04,
-    "anterior": 5.1,
+    "anterior": 5.64,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
@@ -511,8 +511,8 @@
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 4.7,
-    "anterior": 4.02,
+    "altura": 4.74,
+    "anterior": 4.54,
     "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
@@ -521,7 +521,7 @@
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
     "altura": 3,
-    "anterior": 2.42,
+    "anterior": 2.7,
     "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
