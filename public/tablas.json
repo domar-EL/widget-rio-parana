@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 31.2,
+    "altura": 30.9,
     "anterior": 32.7,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 6.96,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -158,18 +158,18 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.22,
+    "altura": 6.24,
     "anterior": 5.99,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.72,
+    "altura": 5.74,
     "anterior": 5.49,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.67,
+    "altura": 5.7,
     "anterior": 5.59,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.22,
+    "altura": 5.24,
     "anterior": 5.18,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -304,7 +304,7 @@
     "rio": "Delta Paraná",
     "altura": 2.8,
     "anterior": 2.68,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
@@ -484,27 +484,27 @@
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 11.84,
+    "altura": 12.14,
     "anterior": 11.34,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
    {
     "puerto": "Colón",
     "rio": "Uruguay",
-    "altura": 7.76,
+    "altura": 7.9,
     "anterior": 7.24,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.04,
+    "altura": 6.14,
     "anterior": 5.64,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
