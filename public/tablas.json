@@ -50,9 +50,9 @@
    {
     "puerto": "Puerto Mani",
     "rio": "Paraná",
-    "altura": 8.85,
+    "altura": 8.59,
     "anterior": 9.02,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 9.5,
     "evac": 10
    },
@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 10.3,
     "anterior": 10.27,
-    "fecha": "2026-12-26T05:00:00.000Z",
+    "fecha": "2026-12-26T16:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-26T07:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -259,7 +259,7 @@
     "rio": "Paraná",
     "altura": 5,
     "anterior": 5.01,
-    "fecha": "2026-12-26T11:00:00.000Z",
+    "fecha": "2026-12-26T17:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.95,
+    "altura": 8.98,
     "anterior": 8.89,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T17:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
