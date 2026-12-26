@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 7.99,
     "anterior": 7.91,
-    "fecha": "2026-12-26T17:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -259,7 +259,7 @@
     "rio": "Paraná",
     "altura": 5,
     "anterior": 5.01,
-    "fecha": "2026-12-26T17:00:00.000Z",
+    "fecha": "2026-12-26T23:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -268,7 +268,7 @@
     "rio": "Paraná",
     "altura": 4.17,
     "anterior": 4.15,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -511,9 +511,9 @@
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 4.74,
+    "altura": 4.86,
     "anterior": 4.54,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T23:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
