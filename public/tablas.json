@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "filas": [
    {
     "puerto": "Andresito",
@@ -115,25 +115,25 @@
     "rio": "Paraná",
     "altura": 8.17,
     "anterior": 8.14,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T11:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 7.99,
+    "altura": 8,
     "anterior": 7.91,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T11:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.75,
+    "altura": 6.77,
     "anterior": 6.71,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T11:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.28,
+    "altura": 7.32,
     "anterior": 7.22,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -249,17 +249,17 @@
     "puerto": "San Lorenzo",
     "rio": "Paraná",
     "altura": 5.36,
-    "anterior": 5.24,
-    "fecha": "2026-12-25T09:00:00.000Z",
+    "anterior": 5.36,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.01,
+    "altura": 5,
     "anterior": 5.01,
-    "fecha": "2026-12-26T05:00:00.000Z",
+    "fecha": "2026-12-26T11:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-25T03:00:00.000Z",
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -484,9 +484,9 @@
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 11.66,
+    "altura": 11.7,
     "anterior": 10.76,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T10:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
