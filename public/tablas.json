@@ -5,18 +5,18 @@
    {
     "puerto": "Andresito",
     "rio": "Iguazú",
-    "altura": 1.8,
-    "anterior": 1.9,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "altura": 1.1,
+    "anterior": 0.6,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 10.5,
     "evac": 13.5
    },
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 31.3,
-    "anterior": 33,
-    "fecha": "2026-12-26T00:00:00.000Z",
+    "altura": 31.5,
+    "anterior": 32.7,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -185,27 +185,27 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.13,
-    "anterior": 6.08,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "altura": 6.12,
+    "anterior": 6.13,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
    {
     "puerto": "Santa Elena",
     "rio": "Paraná",
-    "altura": 6.1,
-    "anterior": 6.02,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "altura": 6.11,
+    "anterior": 6.1,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 6.9,
     "evac": 7.25
    },
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 5.94,
-    "anterior": 5.89,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "altura": 5.98,
+    "anterior": 5.92,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.53,
-    "anterior": 3.48,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "altura": 3.56,
+    "anterior": 3.49,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -466,18 +466,18 @@
    {
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
-    "altura": 33.77,
+    "altura": 34.04,
     "anterior": 32.86,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
    {
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
-    "altura": 14.3,
+    "altura": 14.62,
     "anterior": 13.79,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 2.7,
+    "altura": 2.8,
     "anterior": 2.42,
-    "fecha": "2026-12-25T15:00:00.000Z",
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
