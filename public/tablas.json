@@ -248,9 +248,9 @@
    {
     "puerto": "San Lorenzo",
     "rio": "Paraná",
-    "altura": 5.36,
+    "altura": 5.38,
     "anterior": 5.36,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T09:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -338,9 +338,9 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.33,
+    "altura": 8.35,
     "anterior": 8.2,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.6,
     "anterior": 8.56,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
