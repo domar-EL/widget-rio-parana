@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.38,
     "anterior": 5.36,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.05,
+    "altura": 10.09,
     "anterior": 9.84,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
