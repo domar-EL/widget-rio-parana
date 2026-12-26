@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-25T23:00:00.000Z",
+    "fecha": "2026-12-26T01:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 7.92,
+    "altura": 7.95,
     "anterior": 7.91,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "fecha": "2026-12-26T01:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.9,
+    "altura": 8.91,
     "anterior": 8.88,
-    "fecha": "2026-12-25T17:00:00.000Z",
+    "fecha": "2026-12-26T01:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
