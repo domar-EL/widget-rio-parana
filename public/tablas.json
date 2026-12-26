@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 31.2,
     "anterior": 32.7,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.81,
+    "altura": 4.83,
     "anterior": 4.8,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.73,
+    "altura": 8.74,
     "anterior": 8.68,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -151,16 +151,16 @@
     "rio": "Paraná",
     "altura": 6.5,
     "anterior": 6.3,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.2,
+    "altura": 6.22,
     "anterior": 5.99,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.35,
+    "altura": 7.37,
     "anterior": 7.22,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -214,7 +214,7 @@
     "rio": "Paraná",
     "altura": 5.58,
     "anterior": 5.48,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.76,
     "anterior": 5.71,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
