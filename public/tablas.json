@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.13,
+    "altura": 6.17,
     "anterior": 6.13,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 5.98,
+    "altura": 6.03,
     "anterior": 5.92,
-    "fecha": "2026-12-26T15:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -358,7 +358,7 @@
     "rio": "Paraguay",
     "altura": 8.98,
     "anterior": 8.89,
-    "fecha": "2026-12-26T17:00:00.000Z",
+    "fecha": "2026-12-26T21:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
