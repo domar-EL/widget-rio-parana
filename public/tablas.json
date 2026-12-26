@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 7,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.61,
-    "anterior": 5.51,
-    "fecha": "2026-12-25T21:00:00.000Z",
+    "altura": 5.63,
+    "anterior": 5.59,
+    "fecha": "2026-12-26T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.03,
-    "anterior": 4.95,
-    "fecha": "2026-12-25T23:00:00.000Z",
+    "altura": 5.01,
+    "anterior": 5.01,
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -338,9 +338,9 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.39,
+    "altura": 8.35,
     "anterior": 8.2,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.58,
     "anterior": 8.56,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T05:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
