@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.78,
+    "altura": 4.81,
     "anterior": 4.8,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7,
     "anterior": 6.96,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.56,
+    "altura": 5.58,
     "anterior": 5.48,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.2,
+    "altura": 5.22,
     "anterior": 5.18,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -268,7 +268,7 @@
     "rio": "Paraná",
     "altura": 4.17,
     "anterior": 4.15,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -293,9 +293,9 @@
    {
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
-    "altura": 2.99,
+    "altura": 3,
     "anterior": 2.92,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.41,
+    "altura": 9.42,
     "anterior": 9.32,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.04,
+    "altura": 10.05,
     "anterior": 9.84,
-    "fecha": "2026-12-26T12:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.94,
+    "altura": 8.95,
     "anterior": 8.89,
-    "fecha": "2026-12-26T09:00:00.000Z",
+    "fecha": "2026-12-26T15:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
