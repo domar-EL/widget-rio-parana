@@ -23,9 +23,9 @@
    {
     "puerto": "Libertad",
     "rio": "Paraná",
-    "altura": 29.45,
+    "altura": 29.1,
     "anterior": 29.9,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -68,9 +68,9 @@
    {
     "puerto": "Posadas",
     "rio": "Paraná",
-    "altura": 10.27,
+    "altura": 10.22,
     "anterior": 10.28,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.27,
+    "altura": 6.3,
     "anterior": 6.1,
-    "fecha": "2026-12-27T12:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.54,
+    "altura": 3.56,
     "anterior": 3.54,
-    "fecha": "2026-12-27T06:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -466,9 +466,9 @@
    {
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
-    "altura": 34.45,
+    "altura": 34.6,
     "anterior": 34.04,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
@@ -477,7 +477,7 @@
     "rio": "Uruguay",
     "altura": 15.14,
     "anterior": 14.62,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
