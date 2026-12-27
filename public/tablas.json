@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.03,
+    "altura": 5.04,
     "anterior": 5.01,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "fecha": "2026-12-27T21:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -304,7 +304,7 @@
     "rio": "Delta Paraná",
     "altura": 2.8,
     "anterior": 2.78,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "fecha": "2026-12-27T21:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.24,
+    "altura": 10.25,
     "anterior": 10,
-    "fecha": "2026-12-27T18:00:00.000Z",
+    "fecha": "2026-12-27T21:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.42,
+    "altura": 6.43,
     "anterior": 5.84,
-    "fecha": "2026-12-27T18:00:00.000Z",
+    "fecha": "2026-12-27T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
