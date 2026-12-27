@@ -122,18 +122,18 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 8.03,
+    "altura": 8.04,
     "anterior": 7.99,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-27T23:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.8,
+    "altura": 6.81,
     "anterior": 6.75,
-    "fecha": "2026-12-27T19:00:00.000Z",
+    "fecha": "2026-12-27T23:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
