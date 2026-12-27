@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "filas": [
    {
     "puerto": "Andresito",
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-26T03:00:00.000Z",
+    "fecha": "2026-12-27T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -365,63 +365,28 @@
   ]
  },
  "salado": {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "filas": [
    {
     "estacion": "Tostado (R.N. 95)",
     "rio": "Río Salado",
-    "altura": 3.79,
-    "anterior": 3.67,
+    "altura": 3.73,
+    "anterior": 3.79,
     "alerta": 4
    },
    {
     "estacion": "Calchaquí (R.P. 38)",
     "rio": "Río Calchaquí",
-    "altura": 3.54,
-    "anterior": 3.55,
+    "altura": 3.58,
+    "anterior": 3.54,
     "alerta": 3.5
    },
    {
     "estacion": "Paso de las Piedras (R.P. 39)",
     "rio": "Río Salado",
-    "altura": 6.17,
-    "anterior": 6.08,
+    "altura": 6.22,
+    "anterior": 6.17,
     "alerta": 5
-   },
-   {
-    "estacion": "San Justo (R.P. 2)",
-    "rio": "Río Salado",
-    "altura": 8.6,
-    "anterior": 8.44,
-    "alerta": 9
-   },
-   {
-    "estacion": "Emilia (R.P. 62)",
-    "rio": "Río Salado",
-    "altura": 4.41,
-    "anterior": 4.46,
-    "alerta": 4.5
-   },
-   {
-    "estacion": "Cululú (R.P. 50-s)",
-    "rio": "Arroyo Cululú",
-    "altura": 2.88,
-    "anterior": 2.8,
-    "alerta": 4
-   },
-   {
-    "estacion": "Recreo (R.P. 70)",
-    "rio": "Río Salado",
-    "altura": 4.52,
-    "anterior": 4.01,
-    "alerta": 4.7
-   },
-   {
-    "estacion": "Santo Tomé",
-    "rio": "Río Salado",
-    "altura": 5.7,
-    "anterior": 5.64,
-    "alerta": 4.7
    }
   ]
  },
