@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.1,
     "anterior": 7,
-    "fecha": "2026-12-27T11:00:00.000Z",
+    "fecha": "2026-12-27T13:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 7.95,
+    "altura": 8.02,
     "anterior": 7.99,
-    "fecha": "2026-12-27T11:00:00.000Z",
+    "fecha": "2026-12-27T13:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.49,
+    "altura": 9.51,
     "anterior": 9.41,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T12:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
