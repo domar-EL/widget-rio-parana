@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.52,
+    "altura": 6.54,
     "anterior": 6.43,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -160,7 +160,7 @@
     "rio": "Paraná",
     "altura": 6.24,
     "anterior": 6.1,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.42,
-    "anterior": 7.22,
-    "fecha": "2026-12-27T00:00:00.000Z",
+    "altura": 7.49,
+    "anterior": 7.28,
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.2,
     "anterior": 6.12,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -205,7 +205,7 @@
     "rio": "Paraná",
     "altura": 6.12,
     "anterior": 5.98,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.71,
+    "altura": 5.72,
     "anterior": 5.64,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.3,
     "anterior": 5.18,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -313,7 +313,7 @@
     "rio": "Paraguay",
     "altura": 9.48,
     "anterior": 9.41,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -495,7 +495,7 @@
     "rio": "Uruguay",
     "altura": 7.98,
     "anterior": 7.42,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
