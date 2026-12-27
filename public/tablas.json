@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.03,
     "anterior": 7.99,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "fecha": "2026-12-27T17:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.3,
+    "altura": 5.31,
     "anterior": 5.18,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T15:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 9,
+    "altura": 9.02,
     "anterior": 8.94,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T16:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
