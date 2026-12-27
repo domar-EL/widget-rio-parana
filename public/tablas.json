@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 30.6,
+    "altura": 30.4,
     "anterior": 31.4,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T12:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.83,
     "anterior": 4.84,
-    "fecha": "2026-12-27T09:00:00.000Z",
+    "fecha": "2026-12-27T12:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -387,6 +387,41 @@
     "altura": 6.22,
     "anterior": 6.17,
     "alerta": 5
+   },
+   {
+    "estacion": "San Justo (R.P. 2)",
+    "rio": "Río Salado",
+    "altura": 8.62,
+    "anterior": 8.6,
+    "alerta": 9
+   },
+   {
+    "estacion": "Emilia (R.P. 62)",
+    "rio": "Río Salado",
+    "altura": 4.39,
+    "anterior": 4.41,
+    "alerta": 4.5
+   },
+   {
+    "estacion": "Cululú (R.P. 50-s)",
+    "rio": "Arroyo Cululú",
+    "altura": 2.67,
+    "anterior": 2.88,
+    "alerta": 4
+   },
+   {
+    "estacion": "Recreo (R.P. 70)",
+    "rio": "Río Salado",
+    "altura": 4.82,
+    "anterior": 4.52,
+    "alerta": 4.7
+   },
+   {
+    "estacion": "Santo Tomé",
+    "rio": "Río Salado",
+    "altura": 5.75,
+    "anterior": 5.7,
+    "alerta": 4.7
    }
   ]
  },
