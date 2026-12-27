@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.37,
+    "altura": 8.41,
     "anterior": 8.2,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.65,
+    "altura": 8.67,
     "anterior": 8.56,
-    "fecha": "2026-12-26T18:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
