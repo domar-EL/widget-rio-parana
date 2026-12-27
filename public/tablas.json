@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 30.5,
     "anterior": 31.4,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 17.64,
+    "altura": 17.6,
     "anterior": 17.95,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.75,
+    "altura": 5.78,
     "anterior": 5.66,
-    "fecha": "2026-12-27T03:00:00.000Z",
+    "fecha": "2026-12-27T06:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -356,9 +356,9 @@
    {
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
-    "altura": 8.98,
+    "altura": 8.99,
     "anterior": 8.94,
-    "fecha": "2026-12-27T04:00:00.000Z",
+    "fecha": "2026-12-27T08:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
