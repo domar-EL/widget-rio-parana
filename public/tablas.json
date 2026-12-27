@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 30.9,
+    "altura": 30.8,
     "anterior": 32.7,
-    "fecha": "2026-12-26T21:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.83,
     "anterior": 4.8,
-    "fecha": "2026-12-26T21:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -158,7 +158,7 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.25,
+    "altura": 6.24,
     "anterior": 5.99,
     "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 5.1,
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.17,
     "anterior": 6.13,
-    "fecha": "2026-12-26T21:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.03,
+    "altura": 6.08,
     "anterior": 5.92,
-    "fecha": "2026-12-26T21:00:00.000Z",
+    "fecha": "2026-12-27T00:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
