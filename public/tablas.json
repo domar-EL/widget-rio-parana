@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.1,
     "anterior": 7,
-    "fecha": "2026-12-27T17:00:00.000Z",
+    "fecha": "2026-12-27T19:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -124,16 +124,16 @@
     "rio": "Paraná",
     "altura": 8.03,
     "anterior": 7.99,
-    "fecha": "2026-12-27T17:00:00.000Z",
+    "fecha": "2026-12-27T19:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.78,
+    "altura": 6.8,
     "anterior": 6.75,
-    "fecha": "2026-12-27T07:00:00.000Z",
+    "fecha": "2026-12-27T19:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
