@@ -502,18 +502,18 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.52,
+    "altura": 6.54,
     "anterior": 6.33,
-    "fecha": "2026-12-28T06:00:00.000Z",
+    "fecha": "2026-12-28T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 5.18,
-    "anterior": 4.74,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "altura": 5.38,
+    "anterior": 4.94,
+    "fecha": "2026-12-28T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
