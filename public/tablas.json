@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 17.28,
+    "altura": 17.2,
     "anterior": 17.95,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.75,
+    "altura": 4.73,
     "anterior": 4.84,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.25,
+    "altura": 6.28,
     "anterior": 6.12,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.18,
+    "altura": 6.22,
     "anterior": 5.98,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -223,7 +223,7 @@
     "rio": "Paraná",
     "altura": 5.74,
     "anterior": 5.64,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.25,
+    "altura": 10.27,
     "anterior": 10,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.52,
     "anterior": 8.33,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.75,
     "anterior": 8.6,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.43,
+    "altura": 6.46,
     "anterior": 5.84,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.38,
+    "altura": 3.4,
     "anterior": 2.8,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
