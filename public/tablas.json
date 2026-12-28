@@ -86,9 +86,9 @@
    {
     "puerto": "Ita Ibate",
     "rio": "Paraná",
-    "altura": 7.1,
+    "altura": 7.02,
     "anterior": 7.1,
-    "fecha": "2026-12-28T09:00:00.000Z",
+    "fecha": "2026-12-28T11:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -504,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 6.54,
     "anterior": 6.33,
-    "fecha": "2026-12-28T09:00:00.000Z",
+    "fecha": "2026-12-28T11:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
