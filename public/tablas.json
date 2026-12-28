@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.65,
+    "altura": 4.56,
     "anterior": 4.83,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.64,
+    "altura": 6.65,
     "anterior": 6.55,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -167,18 +167,18 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.91,
+    "altura": 5.93,
     "anterior": 5.78,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 7.83,
+    "altura": 7.86,
     "anterior": 7.54,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -221,9 +221,9 @@
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 5.8,
+    "altura": 5.81,
     "anterior": 5.72,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.8,
     "anterior": 5.77,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.58,
+    "altura": 9.6,
     "anterior": 9.49,
-    "fecha": "2026-12-28T12:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.6,
+    "altura": 8.61,
     "anterior": 8.44,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.8,
+    "altura": 8.81,
     "anterior": 8.7,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -495,16 +495,16 @@
     "rio": "Uruguay",
     "altura": 8.2,
     "anterior": 8,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.54,
+    "altura": 6.58,
     "anterior": 6.33,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -522,7 +522,7 @@
     "rio": "Gualeguaychú",
     "altura": 3.46,
     "anterior": 3.12,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T18:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
