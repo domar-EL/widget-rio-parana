@@ -23,9 +23,9 @@
    {
     "puerto": "Libertad",
     "rio": "Paraná",
-    "altura": 29.1,
-    "anterior": 29.9,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "altura": 29,
+    "anterior": 29.45,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -50,9 +50,9 @@
    {
     "puerto": "Puerto Mani",
     "rio": "Paraná",
-    "altura": 8.45,
-    "anterior": 8.85,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "altura": 8.41,
+    "anterior": 8.59,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 9.5,
     "evac": 10
    },
@@ -60,8 +60,8 @@
     "puerto": "Santa Ana",
     "rio": "Paraná",
     "altura": 9.98,
-    "anterior": 10.3,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "anterior": 10.18,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -87,8 +87,8 @@
     "puerto": "Ita Ibate",
     "rio": "Paraná",
     "altura": 7.1,
-    "anterior": 7,
-    "fecha": "2026-12-28T01:00:00.000Z",
+    "anterior": 7.1,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -114,8 +114,8 @@
     "puerto": "Corrientes",
     "rio": "Paraná",
     "altura": 8.27,
-    "anterior": 8.17,
-    "fecha": "2026-12-28T01:00:00.000Z",
+    "anterior": 8.23,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -123,8 +123,8 @@
     "puerto": "Barranqueras",
     "rio": "Paraná",
     "altura": 8.04,
-    "anterior": 7.99,
-    "fecha": "2026-12-28T01:00:00.000Z",
+    "anterior": 7.95,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
