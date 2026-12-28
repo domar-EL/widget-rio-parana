@@ -69,8 +69,8 @@
     "puerto": "Posadas",
     "rio": "Paraná",
     "altura": 10.22,
-    "anterior": 10.28,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "anterior": 10.27,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -213,8 +213,8 @@
     "puerto": "Paraná",
     "rio": "Paraná",
     "altura": 5.6,
-    "anterior": 5.55,
-    "fecha": "2026-12-28T00:00:00.000Z",
+    "anterior": 5.59,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -231,8 +231,8 @@
     "puerto": "Diamante",
     "rio": "Paraná",
     "altura": 5.8,
-    "anterior": 5.76,
-    "fecha": "2026-12-28T00:00:00.000Z",
+    "anterior": 5.77,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -466,9 +466,9 @@
    {
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
-    "altura": 34.6,
-    "anterior": 34.04,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "altura": 34.73,
+    "anterior": 34.45,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
@@ -476,8 +476,8 @@
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
     "altura": 15.14,
-    "anterior": 14.62,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "anterior": 15.14,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.4,
-    "anterior": 2.8,
-    "fecha": "2026-12-28T00:00:00.000Z",
+    "altura": 3.42,
+    "anterior": 3.12,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
