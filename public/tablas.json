@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.1,
     "anterior": 7.1,
-    "fecha": "2026-12-28T03:00:00.000Z",
+    "fecha": "2026-12-28T05:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -248,9 +248,9 @@
    {
     "puerto": "San Lorenzo",
     "rio": "Paraná",
-    "altura": 5.4,
-    "anterior": 5.36,
-    "fecha": "2026-12-27T15:00:00.000Z",
+    "altura": 5.44,
+    "anterior": 5.38,
+    "fecha": "2026-12-28T03:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
