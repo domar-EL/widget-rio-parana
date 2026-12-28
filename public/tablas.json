@@ -68,9 +68,9 @@
    {
     "puerto": "Posadas",
     "rio": "Paraná",
-    "altura": 10.22,
+    "altura": 10.2,
     "anterior": 10.27,
-    "fecha": "2026-12-28T03:00:00.000Z",
+    "fecha": "2026-12-28T15:00:00.000Z",
     "alerta": 11,
     "evac": 12
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.27,
+    "altura": 8.28,
     "anterior": 8.23,
-    "fecha": "2026-12-28T13:00:00.000Z",
+    "fecha": "2026-12-28T15:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.04,
     "anterior": 7.95,
-    "fecha": "2026-12-28T13:00:00.000Z",
+    "fecha": "2026-12-28T15:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
