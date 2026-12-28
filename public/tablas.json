@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.1,
     "anterior": 7,
-    "fecha": "2026-12-27T23:00:00.000Z",
+    "fecha": "2026-12-28T01:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 7.1,
+    "altura": 7.12,
     "anterior": 7,
-    "fecha": "2026-12-27T21:00:00.000Z",
+    "fecha": "2026-12-28T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
