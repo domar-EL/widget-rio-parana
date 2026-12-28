@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 16.55,
+    "altura": 16.4,
     "anterior": 17.6,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.85,
     "anterior": 10.18,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -313,7 +313,7 @@
     "rio": "Paraguay",
     "altura": 9.6,
     "anterior": 9.49,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.61,
     "anterior": 8.44,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.81,
     "anterior": 8.7,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -502,18 +502,18 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.58,
+    "altura": 6.6,
     "anterior": 6.33,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 5.36,
+    "altura": 5.42,
     "anterior": 4.94,
-    "fecha": "2026-12-28T15:00:00.000Z",
+    "fecha": "2026-12-28T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
