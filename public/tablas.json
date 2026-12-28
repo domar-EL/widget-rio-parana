@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.02,
     "anterior": 7.1,
-    "fecha": "2026-12-28T11:00:00.000Z",
+    "fecha": "2026-12-28T13:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.27,
     "anterior": 8.23,
-    "fecha": "2026-12-28T11:00:00.000Z",
+    "fecha": "2026-12-28T13:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.55,
+    "altura": 8.57,
     "anterior": 8.44,
-    "fecha": "2026-12-28T09:00:00.000Z",
+    "fecha": "2026-12-28T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.76,
+    "altura": 8.78,
     "anterior": 8.7,
-    "fecha": "2026-12-28T09:00:00.000Z",
+    "fecha": "2026-12-28T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -504,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 6.54,
     "anterior": 6.33,
-    "fecha": "2026-12-28T11:00:00.000Z",
+    "fecha": "2026-12-28T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
