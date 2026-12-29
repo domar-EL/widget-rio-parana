@@ -114,8 +114,8 @@
     "puerto": "Corrientes",
     "rio": "Paraná",
     "altura": 8.3,
-    "anterior": 8.23,
-    "fecha": "2026-12-29T01:00:00.000Z",
+    "anterior": 8.27,
+    "fecha": "2026-12-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -222,8 +222,8 @@
     "puerto": "Santa Fe",
     "rio": "Paraná",
     "altura": 5.81,
-    "anterior": 5.72,
-    "fecha": "2026-12-29T00:00:00.000Z",
+    "anterior": 5.76,
+    "fecha": "2026-12-29T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.67,
-    "anterior": 3.54,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "altura": 3.69,
+    "anterior": 3.61,
+    "fecha": "2026-12-29T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -339,8 +339,8 @@
     "puerto": "Bermejo",
     "rio": "Paraguay",
     "altura": 8.63,
-    "anterior": 8.44,
-    "fecha": "2026-12-29T00:00:00.000Z",
+    "anterior": 8.53,
+    "fecha": "2026-12-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -348,8 +348,8 @@
     "puerto": "Las Palmas",
     "rio": "Paraguay",
     "altura": 8.82,
-    "anterior": 8.7,
-    "fecha": "2026-12-29T00:00:00.000Z",
+    "anterior": 8.75,
+    "fecha": "2026-12-29T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
