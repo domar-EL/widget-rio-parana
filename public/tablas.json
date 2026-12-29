@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.83,
     "anterior": 9.98,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -313,7 +313,7 @@
     "rio": "Paraguay",
     "altura": 9.66,
     "anterior": 9.56,
-    "fecha": "2026-12-29T18:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
