@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.29,
+    "altura": 8.3,
     "anterior": 8.23,
-    "fecha": "2026-12-28T23:00:00.000Z",
+    "fecha": "2026-12-29T01:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.06,
     "anterior": 7.95,
-    "fecha": "2026-12-28T23:00:00.000Z",
+    "fecha": "2026-12-29T01:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
