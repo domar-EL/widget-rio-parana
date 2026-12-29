@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 28,
     "anterior": 29.4,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -113,9 +113,9 @@
    {
     "puerto": "Corrientes",
     "rio": "Paraná",
-    "altura": 8.3,
+    "altura": 8.31,
     "anterior": 8.27,
-    "fecha": "2026-12-29T05:00:00.000Z",
+    "fecha": "2026-12-29T07:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
