@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 7.17,
+    "altura": 7.18,
     "anterior": 7.13,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.68,
     "anterior": 6.63,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -167,27 +167,27 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 5.98,
+    "altura": 5.99,
     "anterior": 5.88,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.02,
+    "altura": 8.04,
     "anterior": 7.71,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.34,
+    "altura": 6.4,
     "anterior": 6.3,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.42,
+    "altura": 6.49,
     "anterior": 6.25,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -223,7 +223,7 @@
     "rio": "Paraná",
     "altura": 5.82,
     "anterior": 5.76,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.36,
     "anterior": 5.34,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.48,
     "anterior": 5.44,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -493,9 +493,9 @@
    {
     "puerto": "Colón",
     "rio": "Uruguay",
-    "altura": 8.24,
+    "altura": 8.23,
     "anterior": 8.2,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
@@ -504,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 6.58,
     "anterior": 6.54,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.46,
+    "altura": 3.48,
     "anterior": 3.46,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T12:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
