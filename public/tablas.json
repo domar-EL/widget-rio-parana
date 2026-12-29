@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 28,
+    "altura": 28.3,
     "anterior": 29.4,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.09,
+    "altura": 5.1,
     "anterior": 5.05,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.64,
+    "altura": 8.66,
     "anterior": 8.53,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.84,
+    "altura": 8.86,
     "anterior": 8.75,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
