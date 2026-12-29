@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 16.4,
+    "altura": 16.3,
     "anterior": 17.6,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.85,
     "anterior": 10.18,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -88,7 +88,7 @@
     "rio": "Paraná",
     "altura": 7.02,
     "anterior": 7.1,
-    "fecha": "2026-12-28T23:00:00.000Z",
+    "fecha": "2026-12-29T01:00:00.000Z",
     "alerta": 7,
     "evac": 7.5
    },
@@ -97,16 +97,16 @@
     "rio": "Paraná",
     "altura": 8.99,
     "anterior": 8.94,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.86,
+    "altura": 8.87,
     "anterior": 8.78,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7.15,
     "anterior": 7,
-    "fecha": "2026-12-28T18:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -311,9 +311,9 @@
    {
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
-    "altura": 9.6,
+    "altura": 9.61,
     "anterior": 9.49,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -338,18 +338,18 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.61,
+    "altura": 8.63,
     "anterior": 8.44,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.81,
+    "altura": 8.82,
     "anterior": 8.7,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
