@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.32,
     "anterior": 8.27,
-    "fecha": "2026-12-29T19:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -167,9 +167,9 @@
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 6.01,
+    "altura": 6.02,
     "anterior": 5.88,
-    "fecha": "2026-12-29T18:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.75,
+    "altura": 5.76,
     "anterior": 5.6,
-    "fecha": "2026-12-29T18:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.83,
     "anterior": 5.8,
-    "fecha": "2026-12-29T19:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -259,7 +259,7 @@
     "rio": "Paraná",
     "altura": 5.11,
     "anterior": 5.05,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T21:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
