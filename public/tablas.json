@@ -59,9 +59,9 @@
    {
     "puerto": "Santa Ana",
     "rio": "Paraná",
-    "altura": 9.85,
+    "altura": 9.83,
     "anterior": 9.98,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8,
+    "altura": 8.02,
     "anterior": 7.71,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.7,
+    "altura": 5.71,
     "anterior": 5.6,
-    "fecha": "2026-12-29T06:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -266,9 +266,9 @@
    {
     "puerto": "Villa Constitución",
     "rio": "Paraná",
-    "altura": 4.29,
+    "altura": 4.3,
     "anterior": 4.2,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -286,7 +286,7 @@
     "rio": "Paraná",
     "altura": 3.69,
     "anterior": 3.61,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T09:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
