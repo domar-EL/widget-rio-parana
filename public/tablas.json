@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 28.3,
+    "altura": 28.2,
     "anterior": 29.4,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -302,9 +302,9 @@
    {
     "puerto": "Baradero",
     "rio": "Delta Paraná",
-    "altura": 2.94,
+    "altura": 2.99,
     "anterior": 2.85,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "fecha": "2026-12-29T19:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
