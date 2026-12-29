@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.3,
+    "altura": 6.32,
     "anterior": 6.2,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.37,
+    "altura": 6.41,
     "anterior": 6.12,
-    "fecha": "2026-12-28T21:00:00.000Z",
+    "fecha": "2026-12-29T00:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -408,6 +408,20 @@
     "altura": 2.42,
     "anterior": 2.67,
     "alerta": 4
+   },
+   {
+    "estacion": "Recreo (R.P. 70)",
+    "rio": "Río Salado",
+    "altura": 4.87,
+    "anterior": 4.82,
+    "alerta": 4.7
+   },
+   {
+    "estacion": "Santo Tomé",
+    "rio": "Río Salado",
+    "altura": 5.82,
+    "anterior": 5.75,
+    "alerta": 4.7
    }
   ]
  },
