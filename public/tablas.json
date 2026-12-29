@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.99,
     "anterior": 8.98,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.74,
+    "altura": 5.75,
     "anterior": 5.6,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.37,
+    "altura": 5.39,
     "anterior": 5.34,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -329,18 +329,18 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.51,
+    "altura": 10.52,
     "anterior": 10.31,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.71,
+    "altura": 8.72,
     "anterior": 8.53,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.86,
     "anterior": 8.75,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
