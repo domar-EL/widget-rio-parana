@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.38,
     "anterior": 4.7,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -149,9 +149,9 @@
    {
     "puerto": "Goya",
     "rio": "Paraná",
-    "altura": 6.69,
+    "altura": 6.71,
     "anterior": 6.63,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -160,7 +160,7 @@
     "rio": "Paraná",
     "altura": 6.4,
     "anterior": 6.34,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T18:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 5.83,
     "anterior": 5.8,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "fecha": "2026-12-29T19:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
