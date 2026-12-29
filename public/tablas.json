@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.85,
     "anterior": 9.98,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.99,
     "anterior": 8.98,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.87,
     "anterior": 8.83,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,16 +124,16 @@
     "rio": "Paraná",
     "altura": 8.06,
     "anterior": 8.02,
-    "fecha": "2026-12-29T05:00:00.000Z",
+    "fecha": "2026-12-29T07:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
    {
     "puerto": "Empedrado",
     "rio": "Paraná",
-    "altura": 6.84,
+    "altura": 6.85,
     "anterior": 6.81,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T07:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.34,
     "anterior": 6.3,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -205,7 +205,7 @@
     "rio": "Paraná",
     "altura": 6.42,
     "anterior": 6.25,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.43,
+    "altura": 10.45,
     "anterior": 10.31,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-29T06:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
