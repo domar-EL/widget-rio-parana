@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 15.45,
+    "altura": 15.3,
     "anterior": 16.2,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 8.08,
+    "altura": 8.11,
     "anterior": 8.06,
-    "fecha": "2026-12-30T19:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.52,
     "anterior": 5.48,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.73,
+    "altura": 3.7,
     "anterior": 3.69,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.66,
+    "altura": 10.71,
     "anterior": 10.45,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
