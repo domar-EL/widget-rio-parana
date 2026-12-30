@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 8.1,
+    "altura": 8.08,
     "anterior": 8.06,
-    "fecha": "2026-12-30T17:00:00.000Z",
+    "fecha": "2026-12-30T19:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -329,9 +329,9 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.63,
+    "altura": 10.66,
     "anterior": 10.45,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T18:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
