@@ -50,9 +50,9 @@
    {
     "puerto": "Puerto Mani",
     "rio": "Paraná",
-    "altura": 7.9,
+    "altura": 7.5,
     "anterior": 8.1,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T15:00:00.000Z",
     "alerta": 9.5,
     "evac": 10
    },
@@ -250,7 +250,7 @@
     "rio": "Paraná",
     "altura": 5.52,
     "anterior": 5.48,
-    "fecha": "2026-12-30T09:00:00.000Z",
+    "fecha": "2026-12-30T15:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -484,9 +484,9 @@
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 12.1,
+    "altura": 12.12,
     "anterior": 12.2,
-    "fecha": "2026-12-30T09:00:00.000Z",
+    "fecha": "2026-12-30T15:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
