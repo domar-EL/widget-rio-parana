@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 16,
-    "anterior": 17.1,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "altura": 15.93,
+    "anterior": 16.2,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -78,8 +78,8 @@
     "puerto": "Ituzaingó",
     "rio": "Paraná",
     "altura": 4.38,
-    "anterior": 4.7,
-    "fecha": "2026-12-30T00:00:00.000Z",
+    "anterior": 4.5,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -231,8 +231,8 @@
     "puerto": "Diamante",
     "rio": "Paraná",
     "altura": 5.84,
-    "anterior": 5.8,
-    "fecha": "2026-12-30T00:00:00.000Z",
+    "anterior": 5.82,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -248,9 +248,9 @@
    {
     "puerto": "San Lorenzo",
     "rio": "Paraná",
-    "altura": 5.5,
-    "anterior": 5.44,
-    "fecha": "2026-12-29T15:00:00.000Z",
+    "altura": 5.52,
+    "anterior": 5.48,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
