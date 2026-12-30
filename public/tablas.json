@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "filas": [
    {
     "puerto": "Andresito",
@@ -41,9 +41,9 @@
    {
     "puerto": "Libertador",
     "rio": "Paraná",
-    "altura": 15.93,
+    "altura": 15.8,
     "anterior": 16.2,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 14.5,
     "evac": 15.5
    },
@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.83,
     "anterior": 9.85,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -79,7 +79,7 @@
     "rio": "Paraná",
     "altura": 4.34,
     "anterior": 4.5,
-    "fecha": "2026-12-30T06:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.96,
     "anterior": 8.99,
-    "fecha": "2026-12-30T06:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.1,
     "anterior": 8.06,
-    "fecha": "2026-12-30T07:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.17,
+    "altura": 8.19,
     "anterior": 8,
-    "fecha": "2026-12-30T06:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -267,8 +267,8 @@
     "puerto": "Villa Constitución",
     "rio": "Paraná",
     "altura": 4.3,
-    "anterior": 4.2,
-    "fecha": "2026-12-29T09:00:00.000Z",
+    "anterior": 4.29,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -286,7 +286,7 @@
     "rio": "Paraná",
     "altura": 3.71,
     "anterior": 3.69,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T09:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-29T03:00:00.000Z",
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -357,8 +357,8 @@
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
     "altura": 9.09,
-    "anterior": 9.02,
-    "fecha": "2026-12-29T12:00:00.000Z",
+    "anterior": 9.05,
+    "fecha": "2026-12-30T03:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
