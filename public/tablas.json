@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 28,
     "anterior": 28,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T06:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -123,8 +123,8 @@
     "puerto": "Barranqueras",
     "rio": "Paraná",
     "altura": 8.1,
-    "anterior": 8.02,
-    "fecha": "2026-12-30T01:00:00.000Z",
+    "anterior": 8.06,
+    "fecha": "2026-12-30T07:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -495,7 +495,7 @@
     "rio": "Uruguay",
     "altura": 8.2,
     "anterior": 8.23,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-30T06:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
