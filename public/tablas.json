@@ -59,9 +59,9 @@
    {
     "puerto": "Santa Ana",
     "rio": "Paraná",
-    "altura": 9.83,
+    "altura": 9.81,
     "anterior": 9.98,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.87,
+    "altura": 8.86,
     "anterior": 8.83,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.1,
+    "altura": 8.15,
     "anterior": 7.71,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.76,
+    "altura": 5.78,
     "anterior": 5.6,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
