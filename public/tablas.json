@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.99,
     "anterior": 8.98,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.42,
+    "altura": 6.43,
     "anterior": 6.3,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.53,
+    "altura": 6.56,
     "anterior": 6.25,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -504,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 6.6,
     "anterior": 6.54,
-    "fecha": "2026-12-29T21:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -522,7 +522,7 @@
     "rio": "Gualeguaychú",
     "altura": 3.54,
     "anterior": 3.46,
-    "fecha": "2026-12-29T18:00:00.000Z",
+    "fecha": "2026-12-30T00:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
