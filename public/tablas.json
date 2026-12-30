@@ -97,7 +97,7 @@
     "rio": "Paraná",
     "altura": 8.92,
     "anterior": 8.99,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -140,9 +140,9 @@
    {
     "puerto": "Bella Vista",
     "rio": "Paraná",
-    "altura": 7.21,
+    "altura": 7.24,
     "anterior": 7.17,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.35,
+    "altura": 8.37,
     "anterior": 8,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.91,
+    "altura": 5.92,
     "anterior": 5.7,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.48,
+    "altura": 5.55,
     "anterior": 5.36,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-30T21:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
