@@ -95,9 +95,9 @@
    {
     "puerto": "Itati",
     "rio": "Paraná",
-    "altura": 8.93,
+    "altura": 8.92,
     "anterior": 8.99,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T18:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
@@ -133,7 +133,7 @@
     "rio": "Paraná",
     "altura": 6.92,
     "anterior": 6.85,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T19:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -338,9 +338,9 @@
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.8,
+    "altura": 8.82,
     "anterior": 8.64,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.87,
     "anterior": 8.84,
-    "fecha": "2026-12-30T15:00:00.000Z",
+    "fecha": "2026-12-30T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
