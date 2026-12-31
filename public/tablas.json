@@ -123,8 +123,8 @@
     "puerto": "Barranqueras",
     "rio": "Paraná",
     "altura": 8.11,
-    "anterior": 8.06,
-    "fecha": "2026-12-31T01:00:00.000Z",
+    "anterior": 8.1,
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -158,9 +158,9 @@
    {
     "puerto": "Reconquista",
     "rio": "Paraná",
-    "altura": 6.52,
-    "anterior": 6.36,
-    "fecha": "2026-12-31T00:00:00.000Z",
+    "altura": 6.54,
+    "anterior": 6.42,
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.1,
-    "anterior": 5.09,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "altura": 5.11,
+    "anterior": 5.11,
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -330,8 +330,8 @@
     "puerto": "Formosa",
     "rio": "Paraguay",
     "altura": 10.79,
-    "anterior": 10.45,
-    "fecha": "2026-12-31T00:00:00.000Z",
+    "anterior": 10.58,
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
