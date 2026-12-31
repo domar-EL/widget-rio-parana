@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "filas": [
    {
     "puerto": "Andresito",
@@ -312,8 +312,8 @@
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
     "altura": 9.71,
-    "anterior": 9.63,
-    "fecha": "2026-12-31T00:00:00.000Z",
+    "anterior": 9.67,
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-30T03:00:00.000Z",
+    "fecha": "2026-12-31T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
