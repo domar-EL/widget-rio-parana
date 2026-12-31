@@ -106,7 +106,7 @@
     "rio": "Paraná",
     "altura": 8.84,
     "anterior": 8.86,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.81,
     "anterior": 6.72,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 6.04,
+    "altura": 6.07,
     "anterior": 5.81,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -223,16 +223,16 @@
     "rio": "Paraná",
     "altura": 6.1,
     "anterior": 5.9,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.98,
+    "altura": 6,
     "anterior": 5.84,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.6,
     "anterior": 5.4,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -495,16 +495,16 @@
     "rio": "Uruguay",
     "altura": 8.35,
     "anterior": 8.19,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.74,
+    "altura": 6.76,
     "anterior": 6.6,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -522,7 +522,7 @@
     "rio": "Gualeguaychú",
     "altura": 3.9,
     "anterior": 3.5,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
