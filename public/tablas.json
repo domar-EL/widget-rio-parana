@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 25.2,
     "anterior": 28,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.38,
     "anterior": 8.36,
-    "fecha": "2026-12-31T07:00:00.000Z",
+    "fecha": "2026-12-31T11:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7.25,
     "anterior": 2.7,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -169,7 +169,7 @@
     "rio": "Paraná",
     "altura": 6.15,
     "anterior": 6.03,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -187,7 +187,7 @@
     "rio": "Paraná",
     "altura": 6.61,
     "anterior": 6.43,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 6.85,
+    "altura": 6.94,
     "anterior": 6.6,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.11,
+    "altura": 5.13,
     "anterior": 5.11,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
