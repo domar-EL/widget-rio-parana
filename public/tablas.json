@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 25.7,
+    "altura": 25.3,
     "anterior": 28,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "fecha": "2026-12-31T06:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7.25,
     "anterior": 2.7,
-    "fecha": "2026-12-31T05:00:00.000Z",
+    "fecha": "2026-12-31T07:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
