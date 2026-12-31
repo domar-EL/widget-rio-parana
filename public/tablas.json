@@ -61,7 +61,7 @@
     "rio": "Paraná",
     "altura": 9.83,
     "anterior": 9.83,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.43,
+    "altura": 8.46,
     "anterior": 8.17,
-    "fecha": "2026-12-31T06:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -331,25 +331,25 @@
     "rio": "Paraguay",
     "altura": 10.79,
     "anterior": 10.58,
-    "fecha": "2026-12-31T06:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.88,
+    "altura": 8.89,
     "anterior": 8.77,
-    "fecha": "2026-12-31T06:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
    {
     "puerto": "Las Palmas",
     "rio": "Paraguay",
-    "altura": 8.88,
+    "altura": 8.89,
     "anterior": 8.87,
-    "fecha": "2026-12-31T06:00:00.000Z",
+    "fecha": "2026-12-31T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
