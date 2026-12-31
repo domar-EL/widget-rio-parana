@@ -14,9 +14,9 @@
    {
     "puerto": "Iguazú",
     "rio": "Iguazú",
-    "altura": 24.9,
+    "altura": 24.3,
     "anterior": 28,
-    "fecha": "2026-12-31T17:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -95,18 +95,18 @@
    {
     "puerto": "Itati",
     "rio": "Paraná",
-    "altura": 8.86,
+    "altura": 8.85,
     "anterior": 8.96,
-    "fecha": "2026-12-31T16:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 6.8,
     "evac": 7.5
    },
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.84,
+    "altura": 8.83,
     "anterior": 8.86,
-    "fecha": "2026-12-31T18:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7.25,
     "anterior": 2.7,
-    "fecha": "2026-12-31T18:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -304,7 +304,7 @@
     "rio": "Delta Paraná",
     "altura": 3,
     "anterior": 3,
-    "fecha": "2026-12-31T19:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
@@ -522,7 +522,7 @@
     "rio": "Gualeguaychú",
     "altura": 3.9,
     "anterior": 3.5,
-    "fecha": "2026-12-31T18:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
