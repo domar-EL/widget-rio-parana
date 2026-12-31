@@ -16,7 +16,7 @@
     "rio": "Iguazú",
     "altura": 26,
     "anterior": 28,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-30T23:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.3,
+    "altura": 4.27,
     "anterior": 4.5,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.85,
+    "altura": 8.87,
     "anterior": 8.87,
-    "fecha": "2026-12-30T18:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.81,
     "anterior": 6.68,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -160,16 +160,16 @@
     "rio": "Paraná",
     "altura": 6.52,
     "anterior": 6.36,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
    {
     "puerto": "Esquina",
     "rio": "Paraná",
-    "altura": 6.15,
+    "altura": 6.16,
     "anterior": 5.96,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 5,
     "evac": 5.4
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 5.92,
+    "altura": 5.94,
     "anterior": 5.7,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -239,9 +239,9 @@
    {
     "puerto": "Victoria",
     "rio": "Paraná",
-    "altura": 5.55,
+    "altura": 5.6,
     "anterior": 5.36,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -329,18 +329,18 @@
    {
     "puerto": "Formosa",
     "rio": "Paraguay",
-    "altura": 10.71,
+    "altura": 10.9,
     "anterior": 10.45,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
    {
     "puerto": "Bermejo",
     "rio": "Paraguay",
-    "altura": 8.84,
+    "altura": 8.85,
     "anterior": 8.64,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.88,
     "anterior": 8.84,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -495,16 +495,16 @@
     "rio": "Uruguay",
     "altura": 8.3,
     "anterior": 8.23,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.68,
+    "altura": 6.72,
     "anterior": 6.58,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.8,
+    "altura": 3.82,
     "anterior": 3.48,
-    "fecha": "2026-12-30T21:00:00.000Z",
+    "fecha": "2026-12-31T00:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
