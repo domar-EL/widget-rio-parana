@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 8.11,
+    "altura": 8.1,
     "anterior": 8.1,
-    "fecha": "2026-12-31T05:00:00.000Z",
+    "fecha": "2026-12-31T07:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -133,7 +133,7 @@
     "rio": "Paraná",
     "altura": 6.92,
     "anterior": 6.88,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "fecha": "2026-12-31T07:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
