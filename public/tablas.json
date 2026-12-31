@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4.24,
+    "altura": 4.11,
     "anterior": 4.34,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.85,
+    "altura": 8.84,
     "anterior": 8.86,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.81,
     "anterior": 6.72,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.46,
+    "altura": 8.48,
     "anterior": 8.17,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -230,9 +230,9 @@
    {
     "puerto": "Diamante",
     "rio": "Paraná",
-    "altura": 5.94,
+    "altura": 5.97,
     "anterior": 5.84,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.6,
     "anterior": 5.4,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -331,7 +331,7 @@
     "rio": "Paraguay",
     "altura": 10.79,
     "anterior": 10.58,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.89,
     "anterior": 8.77,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.89,
     "anterior": 8.87,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -495,16 +495,16 @@
     "rio": "Uruguay",
     "altura": 8.35,
     "anterior": 8.19,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.7,
+    "altura": 6.72,
     "anterior": 6.6,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
