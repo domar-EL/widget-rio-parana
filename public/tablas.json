@@ -212,18 +212,18 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 6,
+    "altura": 6.02,
     "anterior": 5.81,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
    {
     "puerto": "Santa Fe",
     "rio": "Paraná",
-    "altura": 6.05,
+    "altura": 6.09,
     "anterior": 5.9,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -520,9 +520,9 @@
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.82,
+    "altura": 3.9,
     "anterior": 3.5,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "fecha": "2026-12-31T12:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
