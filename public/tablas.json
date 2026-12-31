@@ -59,9 +59,9 @@
    {
     "puerto": "Santa Ana",
     "rio": "Paraná",
-    "altura": 9.83,
+    "altura": 9.81,
     "anterior": 9.83,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T18:00:00.000Z",
     "alerta": 9.3,
     "evac": 9.8
    },
@@ -122,9 +122,9 @@
    {
     "puerto": "Barranqueras",
     "rio": "Paraná",
-    "altura": 8.07,
+    "altura": 8.06,
     "anterior": 8.1,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T19:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -133,7 +133,7 @@
     "rio": "Paraná",
     "altura": 6.92,
     "anterior": 6.88,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T19:00:00.000Z",
     "alerta": 6.5,
     "evac": 6.7
    },
@@ -304,7 +304,7 @@
     "rio": "Delta Paraná",
     "altura": 3,
     "anterior": 3,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T19:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
