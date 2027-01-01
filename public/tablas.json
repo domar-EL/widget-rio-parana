@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 3.8,
+    "altura": 3.75,
     "anterior": 4.24,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -104,9 +104,9 @@
    {
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
-    "altura": 8.82,
+    "altura": 8.8,
     "anterior": 8.85,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -115,7 +115,7 @@
     "rio": "Paraná",
     "altura": 8.38,
     "anterior": 8.38,
-    "fecha": "2027-01-01T07:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.06,
     "anterior": 8.1,
-    "fecha": "2027-01-01T05:00:00.000Z",
+    "fecha": "2027-01-01T07:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -142,7 +142,7 @@
     "rio": "Paraná",
     "altura": 7.25,
     "anterior": 7.25,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -151,7 +151,7 @@
     "rio": "Paraná",
     "altura": 6.85,
     "anterior": 6.81,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -160,7 +160,7 @@
     "rio": "Paraná",
     "altura": 6.55,
     "anterior": 6.54,
-    "fecha": "2027-01-01T03:00:00.000Z",
+    "fecha": "2027-01-01T06:00:00.000Z",
     "alerta": 5.1,
     "evac": 5.3
    },
@@ -178,7 +178,7 @@
     "rio": "San Javier",
     "altura": 8.57,
     "anterior": 8.43,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -223,7 +223,7 @@
     "rio": "Paraná",
     "altura": 6.14,
     "anterior": 6.05,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.7
    },
@@ -232,7 +232,7 @@
     "rio": "Paraná",
     "altura": 6.03,
     "anterior": 5.94,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 5.5
    },
@@ -241,7 +241,7 @@
     "rio": "Paraná",
     "altura": 5.6,
     "anterior": 5.6,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 4.6,
     "evac": 4.9
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.19,
+    "altura": 5.2,
     "anterior": 5.11,
-    "fecha": "2027-01-01T03:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -295,16 +295,16 @@
     "rio": "Delta Paraná",
     "altura": 3.41,
     "anterior": 3.25,
-    "fecha": "2027-01-01T03:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
    {
     "puerto": "Baradero",
     "rio": "Delta Paraná",
-    "altura": 3,
-    "anterior": 3,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "altura": 3.05,
+    "anterior": 2.96,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 2.7,
     "evac": 3.1
    },
@@ -331,7 +331,7 @@
     "rio": "Paraguay",
     "altura": 10.85,
     "anterior": 10.79,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 7.8,
     "evac": 8.3
    },
@@ -340,7 +340,7 @@
     "rio": "Paraguay",
     "altura": 8.94,
     "anterior": 8.88,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -349,7 +349,7 @@
     "rio": "Paraguay",
     "altura": 8.9,
     "anterior": 8.88,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -486,7 +486,7 @@
     "rio": "Uruguay",
     "altura": 12,
     "anterior": 12.14,
-    "fecha": "2027-01-01T03:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
@@ -495,25 +495,25 @@
     "rio": "Uruguay",
     "altura": 8.32,
     "anterior": 8.35,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.76,
+    "altura": 6.75,
     "anterior": 6.72,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Campichuelo",
     "rio": "Uruguay",
-    "altura": 5.69,
-    "anterior": 5.55,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "altura": 5.7,
+    "anterior": 5.62,
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -522,7 +522,7 @@
     "rio": "Gualeguaychú",
     "altura": 3.9,
     "anterior": 3.9,
-    "fecha": "2027-01-01T06:00:00.000Z",
+    "fecha": "2027-01-01T09:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
