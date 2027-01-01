@@ -275,9 +275,9 @@
    {
     "puerto": "San Nicolás",
     "rio": "Paraná",
-    "altura": 4.07,
-    "anterior": 4.03,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "altura": 4.15,
+    "anterior": 4.01,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 4.2,
     "evac": 5
    },
