@@ -105,8 +105,8 @@
     "puerto": "Paso de la Patria",
     "rio": "Paraná",
     "altura": 8.82,
-    "anterior": 8.86,
-    "fecha": "2027-01-01T00:00:00.000Z",
+    "anterior": 8.85,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
@@ -141,8 +141,8 @@
     "puerto": "Bella Vista",
     "rio": "Paraná",
     "altura": 7.25,
-    "anterior": 2.7,
-    "fecha": "2027-01-01T00:00:00.000Z",
+    "anterior": 7.25,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -176,9 +176,9 @@
    {
     "puerto": "San Javier (Santa Fe)",
     "rio": "San Javier",
-    "altura": 8.56,
-    "anterior": 8.17,
-    "fecha": "2027-01-01T00:00:00.000Z",
+    "altura": 8.57,
+    "anterior": 8.43,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -212,9 +212,9 @@
    {
     "puerto": "Paraná",
     "rio": "Paraná",
-    "altura": 6.1,
-    "anterior": 5.81,
-    "fecha": "2027-01-01T00:00:00.000Z",
+    "altura": 6.11,
+    "anterior": 6,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 4.7,
     "evac": 5
    },
@@ -257,9 +257,9 @@
    {
     "puerto": "Rosario",
     "rio": "Paraná",
-    "altura": 5.18,
+    "altura": 5.19,
     "anterior": 5.11,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 5,
     "evac": 5.3
    },
@@ -284,9 +284,9 @@
    {
     "puerto": "Ramallo",
     "rio": "Paraná",
-    "altura": 3.76,
-    "anterior": 3.71,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "altura": 3.85,
+    "anterior": 3.74,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
@@ -294,8 +294,8 @@
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
     "altura": 3.41,
-    "anterior": 3.16,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "anterior": 3.25,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
@@ -485,8 +485,8 @@
     "puerto": "Concordia",
     "rio": "Uruguay",
     "altura": 12,
-    "anterior": 12.1,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "anterior": 12.14,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
