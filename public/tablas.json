@@ -5,9 +5,9 @@
    {
     "puerto": "Andresito",
     "rio": "Iguazú",
-    "altura": 1.4,
+    "altura": 0.5,
     "anterior": 0.7,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 10.5,
     "evac": 13.5
    },
@@ -15,8 +15,8 @@
     "puerto": "Iguazú",
     "rio": "Iguazú",
     "altura": 24.3,
-    "anterior": 28,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "anterior": 25.3,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 25,
     "evac": 28
    },
@@ -114,8 +114,8 @@
     "puerto": "Corrientes",
     "rio": "Paraná",
     "altura": 8.38,
-    "anterior": 8.36,
-    "fecha": "2026-12-31T23:00:00.000Z",
+    "anterior": 8.38,
+    "fecha": "2027-01-01T07:00:00.000Z",
     "alerta": 6.5,
     "evac": 7
    },
