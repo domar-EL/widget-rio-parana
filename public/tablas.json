@@ -77,9 +77,9 @@
    {
     "puerto": "Ituzaingó",
     "rio": "Paraná",
-    "altura": 4,
+    "altura": 3.98,
     "anterior": 4.34,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "fecha": "2027-01-01T00:00:00.000Z",
     "alerta": 3.5,
     "evac": 4
    },
