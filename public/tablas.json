@@ -124,7 +124,7 @@
     "rio": "Paraná",
     "altura": 8.06,
     "anterior": 8.1,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "fecha": "2027-01-01T01:00:00.000Z",
     "alerta": 6,
     "evac": 6.5
    },
@@ -185,9 +185,9 @@
    {
     "puerto": "La Paz",
     "rio": "Paraná",
-    "altura": 6.63,
+    "altura": 6.7,
     "anterior": 6.43,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "fecha": "2027-01-01T00:00:00.000Z",
     "alerta": 5.8,
     "evac": 6.15
    },
@@ -203,9 +203,9 @@
    {
     "puerto": "Hernandarias",
     "rio": "Paraná",
-    "altura": 7,
+    "altura": 7.07,
     "anterior": 6.6,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "fecha": "2027-01-01T00:00:00.000Z",
     "alerta": 5.5,
     "evac": 6
    },
@@ -293,9 +293,9 @@
    {
     "puerto": "San Pedro",
     "rio": "Delta Paraná",
-    "altura": 3.39,
+    "altura": 3.41,
     "anterior": 3.16,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "fecha": "2026-12-31T21:00:00.000Z",
     "alerta": 3.4,
     "evac": 3.6
    },
