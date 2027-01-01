@@ -1,6 +1,6 @@
 {
  "parana": {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "filas": [
    {
     "puerto": "Andresito",
@@ -24,8 +24,8 @@
     "puerto": "Libertad",
     "rio": "Paraná",
     "altura": 24.9,
-    "anterior": 27.1,
-    "fecha": "2026-12-31T15:00:00.000Z",
+    "anterior": 25.1,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 29,
     "evac": 31
    },
@@ -249,8 +249,8 @@
     "puerto": "San Lorenzo",
     "rio": "Paraná",
     "altura": 5.5,
-    "anterior": 5.52,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "anterior": 5.5,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 5.2,
     "evac": 5.7
    },
@@ -267,8 +267,8 @@
     "puerto": "Villa Constitución",
     "rio": "Paraná",
     "altura": 4.39,
-    "anterior": 4.3,
-    "fecha": "2026-12-31T21:00:00.000Z",
+    "anterior": 4.36,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 4,
     "evac": 4.5
    },
@@ -312,8 +312,8 @@
     "puerto": "Pilcomayo",
     "rio": "Paraguay",
     "altura": 9.75,
-    "anterior": 9.67,
-    "fecha": "2026-12-31T09:00:00.000Z",
+    "anterior": 9.71,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 5.35,
     "evac": 6
    },
@@ -322,7 +322,7 @@
     "rio": "Paraguay",
     "altura": null,
     "anterior": 1.81,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 6,
     "evac": 6.4
    },
@@ -357,8 +357,8 @@
     "puerto": "Isla del Cerrito",
     "rio": "Paraguay",
     "altura": 9.11,
-    "anterior": 9.09,
-    "fecha": "2026-12-31T03:00:00.000Z",
+    "anterior": 9.11,
+    "fecha": "2027-01-01T03:00:00.000Z",
     "alerta": 6.2,
     "evac": 6.8
    }
@@ -502,9 +502,9 @@
    {
     "puerto": "Concepción del Uruguay",
     "rio": "Uruguay",
-    "altura": 6.75,
+    "altura": 6.74,
     "anterior": 6.72,
-    "fecha": "2027-01-01T09:00:00.000Z",
+    "fecha": "2027-01-01T12:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
