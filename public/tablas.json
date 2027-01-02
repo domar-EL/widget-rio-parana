@@ -430,18 +430,18 @@
    {
     "puerto": "Monte Caseros",
     "rio": "Uruguay",
-    "altura": 6.3,
-    "anterior": 5.97,
-    "fecha": "2027-01-01T15:00:00.000Z",
+    "altura": 6.44,
+    "anterior": 6.3,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 7.5,
     "evac": 8.5
    },
    {
     "puerto": "Mocoretá",
     "rio": "Uruguay",
-    "altura": 9.04,
-    "anterior": 8.86,
-    "fecha": "2027-01-01T15:00:00.000Z",
+    "altura": 9.16,
+    "anterior": 9.07,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 10.3,
     "evac": 12
    },
@@ -457,45 +457,45 @@
    {
     "puerto": "Federación Embalse",
     "rio": "Uruguay",
-    "altura": 34.8,
-    "anterior": 34.59,
-    "fecha": "2027-01-01T15:00:00.000Z",
+    "altura": 34.93,
+    "anterior": 34.84,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": null,
     "evac": null
    },
    {
     "puerto": "Salto Grande Arriba",
     "rio": "Uruguay",
-    "altura": 34.65,
-    "anterior": 34.4,
-    "fecha": "2027-01-01T15:00:00.000Z",
+    "altura": 34.74,
+    "anterior": 34.67,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 35.5,
     "evac": 36
    },
    {
     "puerto": "Salto Grande Abajo",
     "rio": "Uruguay",
-    "altura": 14.73,
-    "anterior": 14.92,
-    "fecha": "2027-01-01T15:00:00.000Z",
+    "altura": 14.63,
+    "anterior": 14.64,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 17.3,
     "evac": 17.8
    },
    {
     "puerto": "Concordia",
     "rio": "Uruguay",
-    "altura": 11.86,
-    "anterior": 12.14,
-    "fecha": "2027-01-01T21:00:00.000Z",
+    "altura": 11.8,
+    "anterior": 11.9,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 11,
     "evac": 12.5
    },
    {
     "puerto": "Colón",
     "rio": "Uruguay",
-    "altura": 8.26,
-    "anterior": 8.35,
-    "fecha": "2027-01-01T21:00:00.000Z",
+    "altura": 8.22,
+    "anterior": 8.28,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 7.1,
     "evac": 7.9
    },
@@ -504,7 +504,7 @@
     "rio": "Uruguay",
     "altura": 6.7,
     "anterior": 6.72,
-    "fecha": "2027-01-01T21:00:00.000Z",
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
@@ -512,17 +512,17 @@
     "puerto": "Campichuelo",
     "rio": "Uruguay",
     "altura": 5.64,
-    "anterior": 5.62,
-    "fecha": "2027-01-01T21:00:00.000Z",
+    "anterior": 5.66,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 5.3,
     "evac": 6.3
    },
    {
     "puerto": "Boca Gualeguaychú",
     "rio": "Gualeguaychú",
-    "altura": 3.76,
-    "anterior": 3.9,
-    "fecha": "2027-01-01T21:00:00.000Z",
+    "altura": 3.72,
+    "anterior": 3.78,
+    "fecha": "2027-01-02T03:00:00.000Z",
     "alerta": 2.9,
     "evac": 3.1
    }
