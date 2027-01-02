@@ -365,62 +365,62 @@
   ]
  },
  "salado": {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "filas": [
    {
     "estacion": "Tostado (R.N. 95)",
     "rio": "Río Salado",
-    "altura": 3.79,
-    "anterior": 3.88,
+    "altura": 3.76,
+    "anterior": 3.79,
     "alerta": 4
    },
    {
     "estacion": "Calchaquí (R.P. 38)",
     "rio": "Río Calchaquí",
     "altura": 3.69,
-    "anterior": 3.66,
+    "anterior": 3.69,
     "alerta": 3.5
    },
    {
     "estacion": "Paso de las Piedras (R.P. 39)",
     "rio": "Río Salado",
     "altura": 6.38,
-    "anterior": 6.37,
+    "anterior": 6.38,
     "alerta": 5
    },
    {
     "estacion": "San Justo (R.P. 2)",
     "rio": "Río Salado",
-    "altura": 9.23,
-    "anterior": 9.35,
+    "altura": 9.17,
+    "anterior": 9.23,
     "alerta": 9
    },
    {
     "estacion": "Emilia (R.P. 62)",
     "rio": "Río Salado",
-    "altura": 5.75,
-    "anterior": 5.22,
+    "altura": 5.89,
+    "anterior": 5.75,
     "alerta": 4.5
    },
    {
     "estacion": "Cululú (R.P. 50-s)",
     "rio": "Arroyo Cululú",
-    "altura": 2.65,
-    "anterior": 2.69,
+    "altura": 2.72,
+    "anterior": 2.65,
     "alerta": 4
    },
    {
     "estacion": "Recreo (R.P. 70)",
     "rio": "Río Salado",
-    "altura": 4.63,
-    "anterior": 4.65,
+    "altura": 4.61,
+    "anterior": 4.63,
     "alerta": 4.7
    },
    {
     "estacion": "Santo Tomé",
     "rio": "Río Salado",
-    "altura": 6.19,
-    "anterior": 6.06,
+    "altura": 6.32,
+    "anterior": 6.19,
     "alerta": 4.7
    }
   ]
